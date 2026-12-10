@@ -1,5 +1,11 @@
 [
   {
+    "title": "Self improving agent sessions",
+    "status": "RESEARCH",
+    "note": "Validated Agent Memory is a research prototype that tests whether AI agents improve more reliably when they only remember lessons that have been checked for correctness.",
+    "url": "https://github.com/snehassan/self-judging-agent"
+  },
+  {
     "title": "Instagram Tech Blog",
     "status": "TINKERING",
     "note": "My tech-fluencer era",
@@ -10,12 +16,6 @@
     "status": "RESEARCHING",
     "note": "Teaching three models to vote on bio-imaging questions at CMU's xulab.",
     "url": "/experience"
-  },
-  {
-    "title": "Self improving agent sessions",
-    "status": "RESEARCH",
-    "note": "Validated Agent Memory is a research prototype that tests whether AI agents improve more reliably when they only remember lessons that have been checked for correctness.",
-    "url": "https://github.com/snehassan/validated-memory"
   },
   {
     "title": "RecoVR",
