@@ -6,11 +6,11 @@ import { createHash, timingSafeEqual } from "crypto";
  * public/images/blog/<file> on GitHub. It's served at /images/blog/<file>
  * once Vercel redeploys (about a minute).
  *
- * POST { password, name, type, data (base64, no data: prefix), slug? }
+ * POST { password, name, type, data (base64, no data: prefix), slug?, folder?: "blog" | "projects" }
  * The editor shrinks images in the browser first, so they stay small.
  */
 
-const DIR = "public/images/blog";
+const FOLDERS = ["blog", "projects"];
 const DEFAULT_REPO = "snehassan/sneha-portfolio";
 const TYPES: Record<string, string> = { "image/jpeg": "jpg", "image/png": "png", "image/webp": "webp", "image/gif": "gif" };
 const MAX_BYTES = 3 * 1024 * 1024;
@@ -36,7 +36,7 @@ export async function POST(req: Request) {
   const repo = process.env.GITHUB_REPO || DEFAULT_REPO;
   if (!password || !token) return NextResponse.json({ error: "Server not configured." }, { status: 500 });
 
-  let body: { password?: string; name?: string; type?: string; data?: string; slug?: string };
+  let body: { password?: string; name?: string; type?: string; data?: string; slug?: string; folder?: string };
   try {
     body = await req.json();
   } catch {
@@ -54,7 +54,9 @@ export async function POST(req: Request) {
   const hash = createHash("sha1").update(bytes).digest("hex").slice(0, 8);
   const prefix = body.slug && /^[a-z0-9-]{1,60}$/.test(body.slug) ? body.slug.slice(0, 40) + "-" : "";
   const file = `${prefix}${clean(body.name || "image")}-${hash}.${ext}`;
-  const url = `/images/blog/${file}`;
+  const folder = FOLDERS.includes(body.folder || "") ? (body.folder as string) : "blog";
+  const DIR = `public/images/${folder}`;
+  const url = `/images/${folder}/${file}`;
 
   const gh = { Authorization: `Bearer ${token}`, Accept: "application/vnd.github+json", "Content-Type": "application/json" };
   const api = `https://api.github.com/repos/${repo}/contents/${DIR}/${file}`;

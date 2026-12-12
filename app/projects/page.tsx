@@ -39,7 +39,7 @@ function Card({ p, big }: { p: Project; big?: boolean }) {
           ))}
           {p.link && (
             <a href={p.link} target="_blank" rel="noreferrer">
-              repo →
+              {/github\.com/.test(p.link) ? "repo →" : "see it →"}
             </a>
           )}
         </div>
