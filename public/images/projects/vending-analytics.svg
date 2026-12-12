@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900">
+<rect width="1600" height="900" fill="#efede6"/>
+<pattern id="d" width="40" height="40" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="2" fill="#1c1c1a" opacity="0.07"/></pattern>
+<rect width="1600" height="900" fill="url(#d)"/>
+<rect x="184" y="124" width="520" height="700" rx="16" fill="#d9d6cc"/>
+<rect x="170" y="110" width="520" height="700" rx="16" fill="#fff" stroke="#1c1c1a" stroke-width="5"/>
+<rect x="210" y="150" width="130" height="120" rx="8" fill="#f4f1ea" stroke="#1c1c1a" stroke-width="3"/>
+<rect x="228" y="180" width="26" height="70" rx="6" fill="#e0607e" stroke="#1c1c1a" stroke-width="3"/>
+<rect x="262" y="180" width="26" height="70" rx="6" fill="#e0607e" stroke="#1c1c1a" stroke-width="3"/>
+<rect x="296" y="180" width="26" height="70" rx="6" fill="#e0607e" stroke="#1c1c1a" stroke-width="3"/>
+<rect x="360" y="150" width="130" height="120" rx="8" fill="#f4f1ea" stroke="#1c1c1a" stroke-width="3"/>
+<rect x="378" y="180" width="26" height="70" rx="6" fill="#f3e6a3" stroke="#1c1c1a" stroke-width="3"/>
+<rect x="412" y="180" width="26" height="70" rx="6" fill="#f3e6a3" stroke="#1c1c1a" stroke-width="3"/>
+<rect x="446" y="180" width="26" height="70" rx="6" fill="#f3e6a3" stroke="#1c1c1a" stroke-width="3"/>
+<rect x="510" y="150" width="130" height="120" rx="8" fill="#f4f1ea" stroke="#1c1c1a" stroke-width="3"/>
+<rect x="528" y="180" width="26" height="70" rx="6" fill="#b8d8f5" stroke="#1c1c1a" stroke-width="3"/>
+<rect x="562" y="180" width="26" height="70" rx="6" fill="#b8d8f5" stroke="#1c1c1a" stroke-width="3"/>
+<rect x="596" y="180" width="26" height="70" rx="6" fill="#b8d8f5" stroke="#1c1c1a" stroke-width="3"/>
+<rect x="210" y="300" width="130" height="120" rx="8" fill="#f4f1ea" stroke="#1c1c1a" stroke-width="3"/>
+<rect x="228" y="330" width="26" height="70" rx="6" fill="#f3e6a3" stroke="#1c1c1a" stroke-width="3"/>
+<rect x="262" y="330" width="26" height="70" rx="6" fill="#f3e6a3" stroke="#1c1c1a" stroke-width="3"/>
+<rect x="296" y="330" width="26" height="70" rx="6" fill="#f3e6a3" stroke="#1c1c1a" stroke-width="3"/>
+<rect x="360" y="300" width="130" height="120" rx="8" fill="#f4f1ea" stroke="#1c1c1a" stroke-width="3"/>
+<rect x="378" y="330" width="26" height="70" rx="6" fill="#b8d8f5" stroke="#1c1c1a" stroke-width="3"/>
+<rect x="412" y="330" width="26" height="70" rx="6" fill="#b8d8f5" stroke="#1c1c1a" stroke-width="3"/>
+<rect x="446" y="330" width="26" height="70" rx="6" fill="#b8d8f5" stroke="#1c1c1a" stroke-width="3"/>
+<rect x="510" y="300" width="130" height="120" rx="8" fill="#f4f1ea" stroke="#1c1c1a" stroke-width="3"/>
+<rect x="502" y="292" width="146" height="136" fill="none" stroke="#e0607e" stroke-width="6" stroke-dasharray="14 8"/>
+<rect x="502" y="252" width="146" height="40" rx="0" fill="#e0607e" stroke="#1c1c1a" stroke-width="0"/>
+<text x="575" y="281" font-family="IBM Plex Mono, ui-monospace, SFMono-Regular, Menlo, monospace" font-size="24" font-weight="600" fill="#fff" text-anchor="middle" opacity="1">empty</text>
+<rect x="210" y="450" width="130" height="120" rx="8" fill="#f4f1ea" stroke="#1c1c1a" stroke-width="3"/>
+<rect x="228" y="480" width="26" height="70" rx="6" fill="#b8d8f5" stroke="#1c1c1a" stroke-width="3"/>
+<rect x="262" y="480" width="26" height="70" rx="6" fill="#b8d8f5" stroke="#1c1c1a" stroke-width="3"/>
+<rect x="296" y="480" width="26" height="70" rx="6" fill="#b8d8f5" stroke="#1c1c1a" stroke-width="3"/>
+<rect x="360" y="450" width="130" height="120" rx="8" fill="#f4f1ea" stroke="#1c1c1a" stroke-width="3"/>
+<rect x="378" y="480" width="26" height="70" rx="6" fill="#b2e8d4" stroke="#1c1c1a" stroke-width="3"/>
+<rect x="412" y="480" width="26" height="70" rx="6" fill="#b2e8d4" stroke="#1c1c1a" stroke-width="3"/>
+<rect x="446" y="480" width="26" height="70" rx="6" fill="#b2e8d4" stroke="#1c1c1a" stroke-width="3"/>
+<rect x="510" y="450" width="130" height="120" rx="8" fill="#f4f1ea" stroke="#1c1c1a" stroke-width="3"/>
+<rect x="528" y="480" width="26" height="70" rx="6" fill="#e0607e" stroke="#1c1c1a" stroke-width="3"/>
+<rect x="562" y="480" width="26" height="70" rx="6" fill="#e0607e" stroke="#1c1c1a" stroke-width="3"/>
+<rect x="596" y="480" width="26" height="70" rx="6" fill="#e0607e" stroke="#1c1c1a" stroke-width="3"/>
+<rect x="210" y="600" width="130" height="120" rx="8" fill="#f4f1ea" stroke="#1c1c1a" stroke-width="3"/>
+<rect x="202" y="592" width="146" height="136" fill="none" stroke="#e0607e" stroke-width="6" stroke-dasharray="14 8"/>
+<rect x="202" y="552" width="146" height="40" rx="0" fill="#e0607e" stroke="#1c1c1a" stroke-width="0"/>
+<text x="275" y="581" font-family="IBM Plex Mono, ui-monospace, SFMono-Regular, Menlo, monospace" font-size="24" font-weight="600" fill="#fff" text-anchor="middle" opacity="1">empty</text>
+<rect x="360" y="600" width="130" height="120" rx="8" fill="#f4f1ea" stroke="#1c1c1a" stroke-width="3"/>
+<rect x="378" y="630" width="26" height="70" rx="6" fill="#e0607e" stroke="#1c1c1a" stroke-width="3"/>
+<rect x="412" y="630" width="26" height="70" rx="6" fill="#e0607e" stroke="#1c1c1a" stroke-width="3"/>
+<rect x="446" y="630" width="26" height="70" rx="6" fill="#e0607e" stroke="#1c1c1a" stroke-width="3"/>
+<rect x="510" y="600" width="130" height="120" rx="8" fill="#f4f1ea" stroke="#1c1c1a" stroke-width="3"/>
+<rect x="528" y="630" width="26" height="70" rx="6" fill="#f3e6a3" stroke="#1c1c1a" stroke-width="3"/>
+<rect x="562" y="630" width="26" height="70" rx="6" fill="#f3e6a3" stroke="#1c1c1a" stroke-width="3"/>
+<rect x="596" y="630" width="26" height="70" rx="6" fill="#f3e6a3" stroke="#1c1c1a" stroke-width="3"/>
+<polyline points="720,460 820,460" fill="none" stroke="#1c1c1a" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="800.6931836384118,470.5473618492925 820,460 800.6931836384118,449.4526381507075" fill="none" stroke="#1c1c1a" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="874" y="204" width="560" height="560" rx="16" fill="#d9d6cc"/>
+<rect x="860" y="190" width="560" height="560" rx="16" fill="#fff" stroke="#1c1c1a" stroke-width="5"/>
+<text x="900" y="260" font-family="IBM Plex Mono, ui-monospace, SFMono-Regular, Menlo, monospace" font-size="32" font-weight="600" fill="#1c1c1a" text-anchor="start" opacity="1">restock</text>
+<rect x="910" y="360" width="60" height="200" fill="#b8d8f5" stroke="#1c1c1a" stroke-width="4"/>
+<rect x="1005" y="420" width="60" height="140" fill="#b2e8d4" stroke="#1c1c1a" stroke-width="4"/>
+<rect x="1100" y="300" width="60" height="260" fill="#f3e6a3" stroke="#1c1c1a" stroke-width="4"/>
+<rect x="1195" y="470" width="60" height="90" fill="#e0607e" stroke="#1c1c1a" stroke-width="4"/>
+<rect x="1290" y="380" width="60" height="180" fill="#cdbaf0" stroke="#1c1c1a" stroke-width="4"/>
+<rect x="900" y="560" width="480" height="5" fill="#1c1c1a"/>
+<rect x="900" y="610" width="480" height="90" rx="12" fill="#f3e6a3" stroke="#1c1c1a" stroke-width="4"/>
+<text x="930" y="667" font-family="IBM Plex Mono, ui-monospace, SFMono-Regular, Menlo, monospace" font-size="30" font-weight="500" fill="#1c1c1a" text-anchor="start" opacity="1">⚠ slot B3 is empty</text>
+</svg>

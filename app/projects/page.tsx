@@ -12,16 +12,18 @@ export const metadata: Metadata = pageMeta({
 
 function Card({ p, big }: { p: Project; big?: boolean }) {
   return (
-    <article className={`card card--${p.shadow}`} style={big ? { gridColumn: "1/-1" } : undefined}>
-      {p.img ? (
-        /* eslint-disable-next-line @next/next/no-img-element */
-        <img className="card-img" src={p.img} alt={p.alt} style={{ height: big ? 240 : 170 }} />
-      ) : (
-        <div className="card-img placeholder" style={{ height: big ? 240 : 170 }} aria-hidden="true">
-          {p.title}
-        </div>
-      )}
-      <div className="proj-body" style={big ? { padding: "26px 30px 28px" } : undefined}>
+    <article className={`card card--${p.shadow}${big ? " proj-card--featured" : ""}`} style={big ? { gridColumn: "1/-1" } : undefined}>
+      <div className={`proj-media proj-media--${p.shadow}`}>
+        {p.img ? (
+          /* eslint-disable-next-line @next/next/no-img-element */
+          <img className="proj-img" src={p.img} alt={p.alt} loading="lazy" />
+        ) : (
+          <div className="proj-img placeholder" aria-hidden="true">
+            {p.title}
+          </div>
+        )}
+      </div>
+      <div className="proj-body">
         <div className="proj-meta">
           <span>{p.kind}</span>
           <span>{p.org}</span>

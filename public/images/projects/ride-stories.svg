@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900">
+<rect width="1600" height="900" fill="#e3effb"/>
+<pattern id="d" width="40" height="40" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="2" fill="#1c1c1a" opacity="0.07"/></pattern>
+<rect width="1600" height="900" fill="url(#d)"/>
+<rect x="244" y="124" width="360" height="690" rx="44" fill="#b8d8f5"/>
+<rect x="230" y="110" width="360" height="690" rx="44" fill="#fff" stroke="#1c1c1a" stroke-width="5"/>
+<rect x="260" y="150" width="300" height="300" rx="18" fill="#eef6fb" stroke="#1c1c1a" stroke-width="4"/>
+<path d="M300 410 C 360 330, 300 260, 400 230 S 480 300, 520 190" fill="none" stroke="#5aa469" stroke-width="10" stroke-linecap="round"/>
+<circle cx="300" cy="410" r="14" fill="#5aa469" stroke="#1c1c1a" stroke-width="4"/>
+<circle cx="520" cy="190" r="14" fill="#e0607e" stroke="#1c1c1a" stroke-width="4"/>
+<text x="270" y="500" font-family="IBM Plex Mono, ui-monospace, SFMono-Regular, Menlo, monospace" font-size="30" font-weight="600" fill="#1c1c1a" text-anchor="start" opacity="1">your ride</text>
+<rect x="270" y="530" width="260" height="18" rx="9.0" fill="#b8d8f5"/>
+<rect x="270" y="570" width="200" height="18" rx="9.0" fill="#b8d8f5"/>
+<rect x="270" y="610" width="230" height="18" rx="9.0" fill="#b8d8f5"/>
+<rect x="270" y="660" width="280" height="90" rx="14" fill="#f3e6a3" stroke="#1c1c1a" stroke-width="4"/>
+<text x="410" y="716" font-family="IBM Plex Mono, ui-monospace, SFMono-Regular, Menlo, monospace" font-size="28" font-weight="500" fill="#1c1c1a" text-anchor="middle" opacity="1">share story</text>
+<rect x="774" y="214" width="620" height="140" rx="14" fill="#b8d8f5"/>
+<rect x="760" y="200" width="620" height="140" rx="14" fill="#fff" stroke="#1c1c1a" stroke-width="5"/>
+<text x="790" y="255" font-family="IBM Plex Mono, ui-monospace, SFMono-Regular, Menlo, monospace" font-size="28" font-weight="500" fill="#1c1c1a" text-anchor="start" opacity="0.6">community</text>
+<rect x="790" y="280" width="420" height="26" rx="13" fill="#b2e8d4"/>
+<rect x="774" y="404" width="620" height="140" rx="14" fill="#b8d8f5"/>
+<rect x="760" y="390" width="620" height="140" rx="14" fill="#fff" stroke="#1c1c1a" stroke-width="5"/>
+<text x="790" y="445" font-family="IBM Plex Mono, ui-monospace, SFMono-Regular, Menlo, monospace" font-size="28" font-weight="500" fill="#1c1c1a" text-anchor="start" opacity="0.6">this week</text>
+<rect x="790" y="470" width="340" height="26" rx="13" fill="#f5d3b0"/>
+<rect x="774" y="594" width="620" height="140" rx="14" fill="#b8d8f5"/>
+<rect x="760" y="580" width="620" height="140" rx="14" fill="#fff" stroke="#1c1c1a" stroke-width="5"/>
+<text x="790" y="635" font-family="IBM Plex Mono, ui-monospace, SFMono-Regular, Menlo, monospace" font-size="28" font-weight="500" fill="#1c1c1a" text-anchor="start" opacity="0.6">your city</text>
+<rect x="790" y="660" width="380" height="26" rx="13" fill="#cdbaf0"/>
+</svg>

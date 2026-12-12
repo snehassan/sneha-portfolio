@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900">
+<rect width="1600" height="900" fill="#ece4fb"/>
+<pattern id="d" width="40" height="40" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="2" fill="#1c1c1a" opacity="0.07"/></pattern>
+<rect width="1600" height="900" fill="url(#d)"/>
+<circle cx="412" cy="462" r="190" fill="#cdbaf0"/>
+<circle cx="400" cy="450" r="190" fill="#fff" stroke="#1c1c1a" stroke-width="5"/>
+<circle cx="400" cy="450" r="150" fill="none" stroke="#e8e5dc" stroke-width="36"/>
+<circle cx="400" cy="450" r="150" fill="none" stroke="#5aa469" stroke-width="36" stroke-dasharray="650 942" transform="rotate(-90 400 450)" stroke-linecap="round"/>
+<text x="400" y="465" font-family="IBM Plex Mono, ui-monospace, SFMono-Regular, Menlo, monospace" font-size="72" font-weight="700" fill="#1c1c1a" text-anchor="middle" opacity="1">69%</text>
+<text x="400" y="515" font-family="IBM Plex Mono, ui-monospace, SFMono-Regular, Menlo, monospace" font-size="26" font-weight="500" fill="#1c1c1a" text-anchor="middle" opacity="0.6">recovery</text>
+<rect x="740" y="190" width="6" height="540" fill="#1c1c1a" opacity="0.3"/>
+<text x="720" y="242" font-family="IBM Plex Mono, ui-monospace, SFMono-Regular, Menlo, monospace" font-size="26" font-weight="500" fill="#1c1c1a" text-anchor="end" opacity="0.6">9:30</text>
+<rect x="780" y="190" width="520" height="76" rx="10" fill="#b2e8d4" stroke="#1c1c1a" stroke-width="4"/>
+<text x="805" y="238" font-family="IBM Plex Mono, ui-monospace, SFMono-Regular, Menlo, monospace" font-size="28" font-weight="500" fill="#1c1c1a" text-anchor="start" opacity="1">deep work</text>
+<text x="720" y="354" font-family="IBM Plex Mono, ui-monospace, SFMono-Regular, Menlo, monospace" font-size="26" font-weight="500" fill="#1c1c1a" text-anchor="end" opacity="0.6">11:30</text>
+<rect x="780" y="302" width="380" height="76" rx="10" fill="#f3e6a3" stroke="#1c1c1a" stroke-width="4"/>
+<text x="805" y="350" font-family="IBM Plex Mono, ui-monospace, SFMono-Regular, Menlo, monospace" font-size="28" font-weight="500" fill="#1c1c1a" text-anchor="start" opacity="1">meetings</text>
+<text x="720" y="466" font-family="IBM Plex Mono, ui-monospace, SFMono-Regular, Menlo, monospace" font-size="26" font-weight="500" fill="#1c1c1a" text-anchor="end" opacity="0.6">13:00</text>
+<rect x="780" y="414" width="300" height="76" rx="10" fill="#fff" stroke="#1c1c1a" stroke-width="4"/>
+<text x="805" y="462" font-family="IBM Plex Mono, ui-monospace, SFMono-Regular, Menlo, monospace" font-size="28" font-weight="500" fill="#1c1c1a" text-anchor="start" opacity="1">lunch + walk</text>
+<text x="720" y="578" font-family="IBM Plex Mono, ui-monospace, SFMono-Regular, Menlo, monospace" font-size="26" font-weight="500" fill="#1c1c1a" text-anchor="end" opacity="0.6">15:00</text>
+<rect x="780" y="526" width="460" height="76" rx="10" fill="#b8d8f5" stroke="#1c1c1a" stroke-width="4"/>
+<text x="805" y="574" font-family="IBM Plex Mono, ui-monospace, SFMono-Regular, Menlo, monospace" font-size="28" font-weight="500" fill="#1c1c1a" text-anchor="start" opacity="1">light tasks</text>
+<text x="720" y="690" font-family="IBM Plex Mono, ui-monospace, SFMono-Regular, Menlo, monospace" font-size="26" font-weight="500" fill="#1c1c1a" text-anchor="end" opacity="0.6">17:30</text>
+<rect x="780" y="638" width="260" height="76" rx="10" fill="#f5c3d8" stroke="#1c1c1a" stroke-width="4"/>
+<text x="805" y="686" font-family="IBM Plex Mono, ui-monospace, SFMono-Regular, Menlo, monospace" font-size="28" font-weight="500" fill="#1c1c1a" text-anchor="start" opacity="1">wind down</text>
+</svg>
