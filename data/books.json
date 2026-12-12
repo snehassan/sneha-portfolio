@@ -1,5 +1,32 @@
 [
   {
+    "title": "The Demon Haunted World",
+    "author": "Carl Sagan",
+    "status": "read",
+    "rating": 4,
+    "take": "",
+    "finished": "",
+    "post": ""
+  },
+  {
+    "title": "Heart Lamp",
+    "author": "Banu Mushtaq",
+    "status": "read",
+    "rating": 4,
+    "take": "",
+    "finished": "",
+    "post": ""
+  },
+  {
+    "title": "The API First World",
+    "author": "Postman",
+    "status": "read",
+    "rating": 4,
+    "take": "",
+    "finished": "",
+    "post": ""
+  },
+  {
     "title": "ADHD 2.0",
     "author": "Edward Hallowell, John Ratey",
     "status": "read",
