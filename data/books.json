@@ -1,9 +1,27 @@
 [
   {
+    "title": "Killers Of The Flower Moon",
+    "author": "David Grann",
+    "status": "read",
+    "rating": 4,
+    "take": "A good take on Native American History",
+    "finished": "",
+    "post": ""
+  },
+  {
+    "title": "Algorithms to Live By",
+    "author": "Brian Christian, Tom Griffiths",
+    "status": "read",
+    "rating": 4,
+    "take": "",
+    "finished": "",
+    "post": "overfitting-in-the-indian-education-system"
+  },
+  {
     "title": "The Design of Everyday Things",
     "author": "Don Norman",
     "status": "read",
-    "rating": 0,
+    "rating": 4,
     "take": "",
     "finished": "",
     "post": "norman-doors-indian-edition"
