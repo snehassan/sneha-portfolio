@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import { pageMeta } from "@/lib/seo";
+import Link from "next/link";
 import { PageShell } from "@/components/PageShell";
 import { CoffeeWord } from "@/components/CoffeeWord";
 
@@ -25,7 +26,7 @@ export default function About() {
         about products that teach, heal, or at minimum, don&apos;t annoy people.
       </p>
       <p className="body-copy" style={{ marginBottom: 40 }}>
-        Off the clock: robots the size of a matchbox, writing on Medium, and
+        Off the clock: robots the size of a matchbox, writing on <Link href="/blog">my blog</Link>, and
         being the designated funny person in serious meetings.
       </p>
 

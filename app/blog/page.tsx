@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import { pageMeta } from "@/lib/seo";
 import Link from "next/link";
 import { PageShell } from "@/components/PageShell";
+import { MEDIUM_URL } from "@/lib/medium";
 import { getAllPosts } from "@/lib/blog";
 import { fmtPostDate } from "@/lib/post";
 import { readingMinutes } from "@/lib/markdown";
@@ -25,8 +26,11 @@ export default function Blog() {
       title="Blog"
       lede={
         <>
-          Notes on what I&apos;m building, reading and breaking, published straight to this site. Older essays are on the{" "}
-          <Link href="/writing">writing page</Link>.
+          Notes on what I&apos;m building, reading and breaking, published straight to this site. You can also find me on{" "}
+          <a href={MEDIUM_URL} target="_blank" rel="noreferrer">
+            Medium
+          </a>{" "}
+          and follow along with the <a href="/blog/rss.xml">RSS feed</a>.
         </>
       }
     >
@@ -36,7 +40,11 @@ export default function Blog() {
             FIRST POST LOADING<span className="blink">_</span>
           </p>
           <p className="body-copy" style={{ margin: "10px 0 0" }}>
-            Nothing here yet. In the meantime, the <Link href="/writing">writing page</Link> has the older stuff.
+            Nothing here yet. In the meantime, my older essays are on{" "}
+            <a href={MEDIUM_URL} target="_blank" rel="noreferrer">
+              Medium
+            </a>
+            .
           </p>
         </div>
       ) : (

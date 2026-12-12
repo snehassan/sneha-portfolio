@@ -7,8 +7,8 @@ import { SiteFooter } from "@/components/SiteFooter";
 import { TrainWord } from "@/components/TrainWord";
 import { CurrentProjects } from "@/components/CurrentProjects";
 import { current } from "@/data/current";
-import { getMediumArticles, MEDIUM_URL } from "@/lib/medium";
-import { getAllPosts, importedFromMedium } from "@/lib/blog";
+import { MEDIUM_URL } from "@/lib/medium";
+import { getAllPosts } from "@/lib/blog";
 import { primaryResume } from "@/data/resumes";
 
 const work = [
@@ -34,13 +34,6 @@ const work = [
   },
 ];
 
-// Fallback writing list if the Medium feed is unreachable at build time.
-const fallbackWriting = [
-  "What benchmarking bio-LLMs taught me about asking questions",
-  "Teaching an AI to not give the answer",
-  "Potholes, scooters, and 92% accuracy",
-];
-
 export const metadata: Metadata = pageMeta({
   title: "Sneha Hassan | Software & AI/ML Engineer",
   description: DEFAULT_DESCRIPTION,
@@ -48,15 +41,11 @@ export const metadata: Metadata = pageMeta({
   type: "profile",
 });
 
-export default async function Home() {
-  const articles = await getMediumArticles(3);
-  // Site blog posts come first, then Medium fills the list up to three.
-  const blogPosts = getAllPosts().map((p) => ({ title: p.title, href: `/blog/${p.slug}` }));
-  const onBlog = importedFromMedium();
-  const medium = articles.length
-    ? articles.filter((a) => !onBlog(a.link, a.title)).map((a) => ({ title: a.title, href: a.link }))
-    : fallbackWriting.map((t) => ({ title: t, href: "/writing" }));
-  const writing = [...blogPosts, ...medium].slice(0, 3);
+export default function Home() {
+  // The three newest blog posts (everything from Medium now lives on the blog).
+  const writing = getAllPosts()
+    .slice(0, 3)
+    .map((p) => ({ title: p.title, href: `/blog/${p.slug}` }));
 
   return (
     <main
@@ -149,13 +138,10 @@ export default async function Home() {
         ))}
       </ul>
       <p style={{ margin: "0 0 20px" }}>
-        More on the <Link href="/blog">blog</Link>, older essays on the{" "}
-        <Link href="/writing">writing page</Link>, some loose{" "}
-        <Link href="/scribbles">scribbles</Link>, and the full archive on{" "}
-        <a href={MEDIUM_URL} target="_blank" rel="noreferrer">
-          Medium
-        </a>
-        .
+        More on the <Link href="/blog">blog</Link>, what I&apos;m reading on the{" "}
+        <Link href="/bookshelf">bookshelf</Link>, and a little{" "}
+        <Link href="/pet">pet</Link> that needs feeding. Say hi on the{" "}
+        <Link href="/guestbook">guestbook</Link>.
       </p>
 
       <h2 style={{ fontSize: 20, fontWeight: 700, margin: "40px 0 14px" }}>

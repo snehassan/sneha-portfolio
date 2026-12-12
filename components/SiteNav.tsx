@@ -7,8 +7,9 @@ export const NAV = [
   { href: "/projects", label: "projects" },
   { href: "/experience", label: "experience" },
   { href: "/blog", label: "blog" },
-  { href: "/writing", label: "writing" },
-  { href: "/scribbles", label: "scribbles" },
+  { href: "/bookshelf", label: "bookshelf" },
+  { href: "/pet", label: "pet" },
+  { href: "/guestbook", label: "guestbook" },
   { href: "/about", label: "about" },
   { href: "/resume", label: "resume" },
 ];
