@@ -1,6 +1,64 @@
 {
   "projects": [
     {
+      "slug": "validated-agent-memory",
+      "title": "Validated Agent Memory",
+      "kind": "Research",
+      "org": "Independent research, CMU xulab GPU cluster",
+      "result": "Agent memory that only keeps lessons approved by a multi-model debate",
+      "body": "This research prototype asks whether AI agents improve more reliably when they only remember lessons that have been checked for correctness. A Qwen2.5-Coder 7B agent works through MBPP programming tasks in order and writes a short lesson after each one. I compare three versions: no memory, every lesson stored, and only lessons that a panel of models approves after debating whether each one is correct. I also stress-test memory by injecting deliberately wrong lessons, and I compare ways to prune memory as it grows. Work in progress.",
+      "tags": [
+        "Python",
+        "vLLM",
+        "LLM agents",
+        "Multi-model debate",
+        "Agent memory"
+      ],
+      "link": "https://github.com/snehassan/validated-memory",
+      "img": "/images/projects/validated-agent-memory.svg",
+      "alt": "Diagram: an agent's lessons pass through a debate between three models, and only approved lessons enter memory",
+      "shadow": "lavender",
+      "featured": true,
+      "home": true,
+      "homeLine": "",
+      "keywords": [
+        "memory",
+        "debate",
+        "self-improving",
+        "poisoning"
+      ]
+    },
+    {
+      "slug": "switchlog",
+      "title": "switchlog",
+      "kind": "Side project",
+      "org": "Personal, open source",
+      "result": "One Python tool shipped as a pip package, a snap and a rock · 17 tests",
+      "body": "Before you switch tasks, switchlog saves a quick snapshot of what you were doing, your next step, and any notes, links and tags. When you come back, you pick up from that snapshot. You can use it from a CLI or a small Tkinter desktop app, and it stores everything in local SQLite. An optional sync API built with FastAPI lets you push snapshots from one machine and pull them on another. It uses bearer-token auth and runs on PostgreSQL or SQLite. I'm writing a blog series about shipping this one tool four ways: pip, snap, rock and charm.",
+      "tags": [
+        "Python",
+        "FastAPI",
+        "SQLite",
+        "PostgreSQL",
+        "Snapcraft",
+        "Rockcraft",
+        "Juju"
+      ],
+      "link": "https://github.com/snehassan/switchlog",
+      "img": "/images/projects/switchlog.svg",
+      "alt": "A terminal saving a switchlog snapshot, with pip, snap, rock and charm packages branching off",
+      "shadow": "peach",
+      "featured": false,
+      "home": true,
+      "homeLine": "",
+      "keywords": [
+        "context switching",
+        "focus",
+        "snapshot",
+        "resume"
+      ]
+    },
+    {
       "slug": "biosemantic-bridge",
       "title": "BioSemantic Bridge",
       "kind": "Research",
@@ -27,6 +85,37 @@
       ],
       "home": true,
       "homeLine": "benchmarking bio-domain LLMs with a multi-agent ensemble decoder"
+    },
+    {
+      "slug": "recovr",
+      "title": "RecoVR",
+      "kind": "Founder",
+      "org": "Incubated by CMU",
+      "result": "+40% fitness outcomes · 20-patient pilot",
+      "body": "Physio homework you actually want to do. A Unity VR app with custom scripting and positional tracking that beat traditional home exercises by 40% on patient fitness outcomes in a 20-patient pilot. I founded it and build it, and Carnegie Mellon incubates it.",
+      "tags": [
+        "Unity",
+        "VR",
+        "Positional tracking"
+      ],
+      "link": "https://github.com/snehassan/RecoVR",
+      "img": "/images/recovr.jpg",
+      "alt": "RecoVR in-headset view of a mobility rehabilitation task",
+      "shadow": "mint",
+      "keywords": [
+        "vr",
+        "virtual",
+        "rehab",
+        "therapy",
+        "physio",
+        "health",
+        "headset",
+        "exercise",
+        "patient"
+      ],
+      "featured": false,
+      "home": true,
+      "homeLine": "VR assistive therapy, incubated at CMU"
     },
     {
       "slug": "pothole-detection",
@@ -90,93 +179,89 @@
       "homeLine": "pedagogical AI that guides with tiered hints"
     },
     {
-      "slug": "recovr",
-      "title": "RecoVR",
-      "kind": "Founder",
-      "org": "Incubated by CMU",
-      "result": "+40% fitness outcomes · 20-patient pilot",
-      "body": "Physio homework you actually want to do. A Unity VR app with custom scripting and positional tracking that beat traditional home exercises by 40% on patient fitness outcomes in a 20-patient pilot. I founded it and build it, and Carnegie Mellon incubates it.",
-      "tags": [
-        "Unity",
-        "VR",
-        "Positional tracking"
-      ],
-      "link": "https://github.com/snehassan/RecoVR",
-      "img": "/images/recovr.jpg",
-      "alt": "RecoVR in-headset view of a mobility rehabilitation task",
-      "shadow": "mint",
-      "keywords": [
-        "vr",
-        "virtual",
-        "rehab",
-        "therapy",
-        "physio",
-        "health",
-        "headset",
-        "exercise",
-        "patient"
-      ],
-      "featured": false,
-      "home": true,
-      "homeLine": "VR assistive therapy, incubated at CMU"
-    },
-    {
-      "slug": "validated-agent-memory",
-      "title": "Validated Agent Memory",
-      "kind": "Research",
-      "org": "Independent research, CMU xulab GPU cluster",
-      "result": "Agent memory that only keeps lessons approved by a multi-model debate",
-      "body": "This research prototype asks whether AI agents improve more reliably when they only remember lessons that have been checked for correctness. A Qwen2.5-Coder 7B agent works through MBPP programming tasks in order and writes a short lesson after each one. I compare three versions: no memory, every lesson stored, and only lessons that a panel of models approves after debating whether each one is correct. I also stress-test memory by injecting deliberately wrong lessons, and I compare ways to prune memory as it grows. Work in progress.",
-      "tags": [
-        "Python",
-        "vLLM",
-        "LLM agents",
-        "Multi-model debate",
-        "Agent memory"
-      ],
-      "link": "https://github.com/snehassan/validated-memory",
-      "img": "/images/projects/validated-agent-memory.svg",
-      "alt": "Diagram: an agent's lessons pass through a debate between three models, and only approved lessons enter memory",
-      "shadow": "lavender",
-      "featured": false,
-      "home": false,
-      "homeLine": "",
-      "keywords": [
-        "memory",
-        "debate",
-        "self-improving",
-        "poisoning"
-      ]
-    },
-    {
-      "slug": "switchlog",
-      "title": "switchlog",
+      "slug": "favourite-places",
+      "title": "Favourite Places",
       "kind": "Side project",
-      "org": "Personal, open source",
-      "result": "One Python tool shipped as a pip package, a snap and a rock · 17 tests",
-      "body": "Before you switch tasks, switchlog saves a quick snapshot of what you were doing, your next step, and any notes, links and tags. When you come back, you pick up from that snapshot. You can use it from a CLI or a small Tkinter desktop app, and it stores everything in local SQLite. An optional sync API built with FastAPI lets you push snapshots from one machine and pull them on another. It uses bearer-token auth and runs on PostgreSQL or SQLite. I'm writing a blog series about shipping this one tool four ways: pip, snap, rock and charm.",
+      "org": "Personal",
+      "result": "5 cities drawn as round 1 km maps from OpenStreetMap",
+      "body": "I made this after lunch one day when I was bored. It's a set of round, poster-style maps of places I love: Fort Kochi, The Point in Pittsburgh, Washington Square in New York, the Rialto in Venice, and Fort & CSMT in Mumbai. The script pulls street and building data from OpenStreetMap with prettymapp and rotates through several Overpass servers when they're busy. It also includes a custom \"Lagoon\" colour style that I made by shifting the hues of a built-in style. Each map is saved as a 300 dpi PNG.",
       "tags": [
         "Python",
-        "FastAPI",
-        "SQLite",
-        "PostgreSQL",
-        "Snapcraft",
-        "Rockcraft",
-        "Juju"
+        "OpenStreetMap",
+        "prettymapp",
+        "matplotlib"
       ],
-      "link": "https://github.com/snehassan/switchlog",
-      "img": "/images/projects/switchlog.svg",
-      "alt": "A terminal saving a switchlog snapshot, with pip, snap, rock and charm packages branching off",
-      "shadow": "peach",
+      "link": "https://github.com/snehassan/favourite-places",
+      "img": "/images/projects/favourite-places-kochi.jpg",
+      "alt": "Round street map of Fort Kochi in green, cream and yellow tones",
+      "shadow": "mint",
       "featured": false,
       "home": false,
       "homeLine": "",
       "keywords": [
-        "context switching",
-        "focus",
-        "snapshot",
-        "resume"
+        "maps",
+        "kochi",
+        "venice",
+        "travel",
+        "cities"
       ]
+    },
+    {
+      "slug": "daily-os",
+      "title": "Daily OS",
+      "kind": "Side project",
+      "org": "Open source",
+      "result": "Recovery-aware scheduling, installable PWA",
+      "body": "Pulls your Whoop recovery score, HRV and wake time, then picks and time-shifts the right schedule for the day. Installable PWA with a full schedule editor.",
+      "tags": [
+        "TypeScript",
+        "Next.js",
+        "Whoop API"
+      ],
+      "link": "https://github.com/snehassan/daily-os",
+      "img": "/images/daily-os.svg",
+      "alt": "Daily OS, recovery-aware scheduling driven by Whoop data",
+      "shadow": "lavender",
+      "keywords": [
+        "sleep",
+        "schedule",
+        "calendar",
+        "whoop",
+        "recovery",
+        "day",
+        "plan"
+      ],
+      "featured": false,
+      "home": false,
+      "homeLine": ""
+    },
+    {
+      "slug": "ride-stories",
+      "title": "Ride Stories",
+      "kind": "Product",
+      "org": "Ather Energy",
+      "result": "Ride details and EV community stats",
+      "body": "Ride details for every trip, plus stats from the wider EV community, built for Ather riders.",
+      "tags": [
+        "EV",
+        "Community"
+      ],
+      "link": "",
+      "img": "",
+      "alt": "Ride Stories",
+      "shadow": "blue",
+      "keywords": [
+        "ride",
+        "trip",
+        "stats",
+        "community",
+        "ev",
+        "electric",
+        "rider"
+      ],
+      "featured": false,
+      "home": false,
+      "homeLine": ""
     },
     {
       "slug": "notebuddy",
@@ -237,63 +322,6 @@
       "homeLine": ""
     },
     {
-      "slug": "daily-os",
-      "title": "Daily OS",
-      "kind": "Side project",
-      "org": "Open source",
-      "result": "Recovery-aware scheduling, installable PWA",
-      "body": "Pulls your Whoop recovery score, HRV and wake time, then picks and time-shifts the right schedule for the day. Installable PWA with a full schedule editor.",
-      "tags": [
-        "TypeScript",
-        "Next.js",
-        "Whoop API"
-      ],
-      "link": "https://github.com/snehassan/daily-os",
-      "img": "/images/daily-os.svg",
-      "alt": "Daily OS, recovery-aware scheduling driven by Whoop data",
-      "shadow": "lavender",
-      "keywords": [
-        "sleep",
-        "schedule",
-        "calendar",
-        "whoop",
-        "recovery",
-        "day",
-        "plan"
-      ],
-      "featured": false,
-      "home": false,
-      "homeLine": ""
-    },
-    {
-      "slug": "ride-stories",
-      "title": "Ride Stories",
-      "kind": "Product",
-      "org": "Ather Energy",
-      "result": "Ride details and EV community stats",
-      "body": "Ride details for every trip, plus stats from the wider EV community, built for Ather riders.",
-      "tags": [
-        "EV",
-        "Community"
-      ],
-      "link": "",
-      "img": "",
-      "alt": "Ride Stories",
-      "shadow": "blue",
-      "keywords": [
-        "ride",
-        "trip",
-        "stats",
-        "community",
-        "ev",
-        "electric",
-        "rider"
-      ],
-      "featured": false,
-      "home": false,
-      "homeLine": ""
-    },
-    {
       "slug": "zippy",
       "title": "Zippy",
       "kind": "Product research",
@@ -319,34 +347,6 @@
       "featured": false,
       "home": false,
       "homeLine": ""
-    },
-    {
-      "slug": "favourite-places",
-      "title": "Favourite Places",
-      "kind": "Side project",
-      "org": "Personal",
-      "result": "5 cities drawn as round 1 km maps from OpenStreetMap",
-      "body": "I made this after lunch one day when I was bored. It's a set of round, poster-style maps of places I love: Fort Kochi, The Point in Pittsburgh, Washington Square in New York, the Rialto in Venice, and Fort & CSMT in Mumbai. The script pulls street and building data from OpenStreetMap with prettymapp and rotates through several Overpass servers when they're busy. It also includes a custom \"Lagoon\" colour style that I made by shifting the hues of a built-in style. Each map is saved as a 300 dpi PNG.",
-      "tags": [
-        "Python",
-        "OpenStreetMap",
-        "prettymapp",
-        "matplotlib"
-      ],
-      "link": "https://github.com/snehassan/favourite-places",
-      "img": "/images/projects/favourite-places-kochi.jpg",
-      "alt": "Round street map of Fort Kochi in green, cream and yellow tones",
-      "shadow": "mint",
-      "featured": false,
-      "home": false,
-      "homeLine": "",
-      "keywords": [
-        "maps",
-        "kochi",
-        "venice",
-        "travel",
-        "cities"
-      ]
     },
     {
       "slug": "youjam",
