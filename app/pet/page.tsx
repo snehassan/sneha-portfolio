@@ -15,7 +15,7 @@ export default function Pet() {
       wide
       eyebrow="a tiny model that lives here"
       title="Meet Epoch"
-      lede="Epoch is a very small model with very big feelings. Everyone who visits looks after the same pet, so if it's hungry, it's on all of us."
+      lede="Epoch is a very small model with very big feelings. Everyone who visits looks after the same pet, so if it's hungry, it's on all of us. So you'd better feed it and pat it. It's doing its best."
     >
       <PetRoom />
     </PageShell>

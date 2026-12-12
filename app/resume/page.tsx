@@ -1,33 +1,31 @@
 import type { Metadata } from "next";
 import { pageMeta } from "@/lib/seo";
 import { PageShell } from "@/components/PageShell";
-import { resumes } from "@/data/resumes";
+import { primaryResume as r } from "@/data/resumes";
 
 export const metadata: Metadata = pageMeta({
   title: "Resume | Sneha Hassan",
-  description:
-    "Download Sneha Hassan's resume: software engineering, solutions engineering and product versions.",
+  description: "Sneha Hassan's resume: software and AI/ML engineering across production ML at Ather Energy, Telvue, and GenAI research at Carnegie Mellon.",
   path: "/resume",
 });
 
 export default function ResumePage() {
   return (
-    <PageShell
-      eyebrow={`${resumes.length} versions · pdf`}
-      title="Resume"
-      lede="Same experience, framed for different kinds of roles. Grab whichever fits the conversation."
-    >
-      <div style={{ display: "flex", flexDirection: "column" }}>
-        {resumes.map((r) => (
-          <a key={r.file} href={r.file} target="_blank" rel="noreferrer" className="article-row">
-            <div className="row-meta">
-              <span className="pill">PDF</span>
-              {r.primary && <span>DEFAULT</span>}
-            </div>
-            <h2 className="row-title">{r.role}</h2>
-            <p className="row-text">{r.blurb}</p>
-          </a>
-        ))}
+    <PageShell eyebrow={`pdf · updated ${r.updated.toLowerCase()}`} title="Resume" lede={r.blurb}>
+      <div style={{ display: "flex", gap: 12, flexWrap: "wrap", margin: "0 0 28px" }}>
+        <a href={r.file} target="_blank" rel="noreferrer" className="pet-btn pet-btn--primary" style={{ textDecoration: "none" }}>
+          open the pdf ↗
+        </a>
+        <a href={r.file} download="Sneha-Hassan-Resume.pdf" className="pet-btn" style={{ textDecoration: "none" }}>
+          download
+        </a>
+      </div>
+      <div className="resume-frame card card--blue">
+        <object data={`${r.file}#view=FitH`} type="application/pdf" aria-label="Sneha Hassan's resume">
+          <p className="body-copy" style={{ padding: 24 }}>
+            Your browser can&apos;t show the PDF here. <a href={r.file}>Open it instead</a>.
+          </p>
+        </object>
       </div>
     </PageShell>
   );

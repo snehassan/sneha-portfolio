@@ -10,29 +10,12 @@ import { current } from "@/data/current";
 import { MEDIUM_URL } from "@/lib/medium";
 import { getAllPosts } from "@/lib/blog";
 import { primaryResume } from "@/data/resumes";
+import { projects } from "@/data/projects";
 
-const work = [
-  {
-    name: "BioSemantic Bridge",
-    blurb: "benchmarking bio-domain LLMs with a multi-agent ensemble decoder",
-    img: "/images/biosemantic.svg",
-  },
-  {
-    name: "Socratic LLM Tutor",
-    blurb: "pedagogical AI that guides with tiered hints",
-    img: "/images/socratic.svg",
-  },
-  {
-    name: "Pothole Detection",
-    blurb: "accelerometer ML deployed across Ather's rider base",
-    img: "/images/pothole.svg",
-  },
-  {
-    name: "RecoVR",
-    blurb: "VR assistive therapy, incubated at CMU",
-    img: "/images/recovr.jpg",
-  },
-];
+// Homepage "Work" list: projects marked "show on homepage" in /projects/admin.
+const work = projects
+  .filter((p) => p.home)
+  .map((p) => ({ name: p.title, blurb: p.homeLine || p.result, img: p.img }));
 
 export const metadata: Metadata = pageMeta({
   title: "Sneha Hassan | Software & AI/ML Engineer",
@@ -109,7 +92,7 @@ export default function Home() {
         {work.map((w) => (
           <Link key={w.name} href="/projects" className="work-row">
             {/* eslint-disable-next-line @next/next/no-img-element */}
-            <img className="thumb" src={w.img} alt="" aria-hidden="true" />
+            {w.img ? <img className="thumb" src={w.img} alt="" aria-hidden="true" /> : <span className="thumb placeholder" aria-hidden="true" />}
             <span>
               <em className="chip-em">{w.name}</em>: {w.blurb}
             </span>
