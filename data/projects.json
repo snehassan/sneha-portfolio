@@ -71,8 +71,8 @@
         "Bioinformatics"
       ],
       "link": "https://github.com/snehassan/bioexpert",
-      "img": "/images/biosemantic.svg",
-      "alt": "BioSemantic Bridge, multi-agent LLM benchmarking for biology at CMU xulab",
+      "img": "/images/projects/biosemantic.svg",
+      "alt": "A biology question going to three bio-LLMs whose answers are combined by a vote",
       "shadow": "lavender",
       "featured": true,
       "keywords": [
@@ -130,8 +130,8 @@
         "ML"
       ],
       "link": "",
-      "img": "/images/pothole.svg",
-      "alt": "Pothole detection model built at Ather Energy",
+      "img": "/images/projects/pothole.svg",
+      "alt": "An accelerometer trace with a spike flagged as a pothole, above a scooter on the road",
       "shadow": "peach",
       "keywords": [
         "pothole",
@@ -161,8 +161,8 @@
         "Flask"
       ],
       "link": "https://github.com/snehassan/socratic-llm",
-      "img": "/images/socratic.svg",
-      "alt": "Socratic LLM Tutor, a tutor that guides with hints instead of answers",
+      "img": "/images/projects/socratic.svg",
+      "alt": "A student asks for the answer and the tutor replies with a guiding question and hints",
       "shadow": "blue",
       "keywords": [
         "tutor",
@@ -219,8 +219,8 @@
         "Whoop API"
       ],
       "link": "https://github.com/snehassan/daily-os",
-      "img": "/images/daily-os.svg",
-      "alt": "Daily OS, recovery-aware scheduling driven by Whoop data",
+      "img": "/images/projects/daily-os.svg",
+      "alt": "A 69% recovery ring next to a day schedule reshaped around it",
       "shadow": "lavender",
       "keywords": [
         "sleep",
@@ -247,8 +247,8 @@
         "Community"
       ],
       "link": "",
-      "img": "",
-      "alt": "Ride Stories",
+      "img": "/images/projects/ride-stories.svg",
+      "alt": "A phone showing a ride route with a share button, beside community ride stats",
       "shadow": "blue",
       "keywords": [
         "ride",
@@ -304,8 +304,8 @@
         "React"
       ],
       "link": "",
-      "img": "",
-      "alt": "Vending Analytics",
+      "img": "/images/projects/vending-analytics.svg",
+      "alt": "A vending machine with empty slots detected, feeding a restock dashboard",
       "shadow": "gray",
       "keywords": [
         "vending",
@@ -361,8 +361,8 @@
         "Firebase"
       ],
       "link": "https://github.com/snehassan/YouJam",
-      "img": "/images/youjam.svg",
-      "alt": "YouJam, watching YouTube in sync with friends",
+      "img": "/images/projects/youjam.svg",
+      "alt": "Three video players at the same moment, kept in sync",
       "shadow": "peach",
       "keywords": [
         "youtube",

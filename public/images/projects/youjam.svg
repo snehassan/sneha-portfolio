@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900">
+<rect width="1600" height="900" fill="#fcecdc"/>
+<pattern id="d" width="40" height="40" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="2" fill="#1c1c1a" opacity="0.07"/></pattern>
+<rect width="1600" height="900" fill="url(#d)"/>
+<rect x="174" y="174" width="400" height="300" rx="14" fill="#f5d3b0"/>
+<rect x="160" y="160" width="400" height="300" rx="14" fill="#fff" stroke="#1c1c1a" stroke-width="5"/>
+<rect x="184" y="184" width="352" height="190" rx="8" fill="#1c1c1a" stroke="#1c1c1a" stroke-width="0"/>
+<path d="M340 245 L 390 279 L 340 313 Z" fill="#fff"/>
+<rect x="184" y="398" width="352" height="12" rx="6" fill="#e8e3d8"/><rect x="184" y="398" width="210" height="12" rx="6" fill="#e0607e"/>
+<circle cx="394" cy="404" r="14" fill="#fff" stroke="#1c1c1a" stroke-width="4"/>
+<circle cx="540" cy="180" r="34" fill="#b2e8d4" stroke="#1c1c1a" stroke-width="4"/>
+<rect x="614" y="344" width="400" height="300" rx="14" fill="#f5d3b0"/>
+<rect x="600" y="330" width="400" height="300" rx="14" fill="#fff" stroke="#1c1c1a" stroke-width="5"/>
+<rect x="624" y="354" width="352" height="190" rx="8" fill="#1c1c1a" stroke="#1c1c1a" stroke-width="0"/>
+<path d="M780 415 L 830 449 L 780 483 Z" fill="#fff"/>
+<rect x="624" y="568" width="352" height="12" rx="6" fill="#e8e3d8"/><rect x="624" y="568" width="210" height="12" rx="6" fill="#e0607e"/>
+<circle cx="834" cy="574" r="14" fill="#fff" stroke="#1c1c1a" stroke-width="4"/>
+<circle cx="980" cy="350" r="34" fill="#cdbaf0" stroke="#1c1c1a" stroke-width="4"/>
+<rect x="1054" y="174" width="400" height="300" rx="14" fill="#f5d3b0"/>
+<rect x="1040" y="160" width="400" height="300" rx="14" fill="#fff" stroke="#1c1c1a" stroke-width="5"/>
+<rect x="1064" y="184" width="352" height="190" rx="8" fill="#1c1c1a" stroke="#1c1c1a" stroke-width="0"/>
+<path d="M1220 245 L 1270 279 L 1220 313 Z" fill="#fff"/>
+<rect x="1064" y="398" width="352" height="12" rx="6" fill="#e8e3d8"/><rect x="1064" y="398" width="210" height="12" rx="6" fill="#e0607e"/>
+<circle cx="1274" cy="404" r="14" fill="#fff" stroke="#1c1c1a" stroke-width="4"/>
+<circle cx="1420" cy="180" r="34" fill="#f3e6a3" stroke="#1c1c1a" stroke-width="4"/>
+<polyline points="560,380 600,430" fill="none" stroke="#1c1c1a" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="14 10"/>
+<polyline points="1040,380 1000,430" fill="none" stroke="#1c1c1a" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="14 10"/>
+<rect x="560" y="700" width="480" height="90" rx="45" fill="#b2e8d4" stroke="#1c1c1a" stroke-width="5"/>
+<text x="800" y="757" font-family="IBM Plex Mono, ui-monospace, SFMono-Regular, Menlo, monospace" font-size="34" font-weight="600" fill="#1c1c1a" text-anchor="middle" opacity="1">in sync · 2:31</text>
+</svg>

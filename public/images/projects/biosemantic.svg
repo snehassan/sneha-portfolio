@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900">
+<rect width="1600" height="900" fill="#ece4fb"/>
+<pattern id="d" width="40" height="40" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="2" fill="#1c1c1a" opacity="0.07"/></pattern>
+<rect width="1600" height="900" fill="url(#d)"/>
+<rect x="164" y="314" width="380" height="300" rx="12" fill="#cdbaf0"/>
+<rect x="150" y="300" width="380" height="300" rx="12" fill="#fff" stroke="#1c1c1a" stroke-width="5"/>
+<text x="180" y="360" font-family="IBM Plex Mono, ui-monospace, SFMono-Regular, Menlo, monospace" font-size="26" font-weight="500" fill="#1c1c1a" text-anchor="start" opacity="0.6">Q 117 / 205</text>
+<text x="180" y="415" font-family="Georgia, 'Times New Roman', serif" font-size="36" font-weight="700" fill="#1c1c1a" text-anchor="start" opacity="1">Which gene</text>
+<text x="180" y="460" font-family="Georgia, 'Times New Roman', serif" font-size="36" font-weight="700" fill="#1c1c1a" text-anchor="start" opacity="1">regulates...?</text>
+<rect x="180" y="500" width="300" height="16" rx="8.0" fill="#cdbaf0"/>
+<rect x="180" y="534" width="240" height="16" rx="8.0" fill="#cdbaf0"/>
+<rect x="694" y="214" width="300" height="120" rx="12" fill="#b8d8f5"/>
+<rect x="680" y="200" width="300" height="120" rx="12" fill="#fff" stroke="#1c1c1a" stroke-width="5"/>
+<text x="710" y="252" font-family="IBM Plex Mono, ui-monospace, SFMono-Regular, Menlo, monospace" font-size="30" font-weight="600" fill="#1c1c1a" text-anchor="start" opacity="1">bio-LLM 1</text>
+<text x="710" y="295" font-family="IBM Plex Mono, ui-monospace, SFMono-Regular, Menlo, monospace" font-size="28" font-weight="500" fill="#1c1c1a" text-anchor="start" opacity="0.7">answer: B</text>
+<polyline points="540,450 610,450 610,260 670,260" fill="none" stroke="#1c1c1a" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="650.6931836384118,270.5473618492925 670,260 650.6931836384118,249.45263815070754" fill="none" stroke="#1c1c1a" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="990,260 1060,260 1060,450 1120,450" fill="none" stroke="#1c1c1a" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="694" y="389" width="300" height="120" rx="12" fill="#b8d8f5"/>
+<rect x="680" y="375" width="300" height="120" rx="12" fill="#fff" stroke="#1c1c1a" stroke-width="5"/>
+<text x="710" y="427" font-family="IBM Plex Mono, ui-monospace, SFMono-Regular, Menlo, monospace" font-size="30" font-weight="600" fill="#1c1c1a" text-anchor="start" opacity="1">bio-LLM 2</text>
+<text x="710" y="470" font-family="IBM Plex Mono, ui-monospace, SFMono-Regular, Menlo, monospace" font-size="28" font-weight="500" fill="#1c1c1a" text-anchor="start" opacity="0.7">answer: B</text>
+<polyline points="540,450 610,450 610,435 670,435" fill="none" stroke="#1c1c1a" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="650.6931836384118,445.5473618492925 670,435 650.6931836384118,424.4526381507075" fill="none" stroke="#1c1c1a" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="990,435 1060,435 1060,450 1120,450" fill="none" stroke="#1c1c1a" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="694" y="564" width="300" height="120" rx="12" fill="#b8d8f5"/>
+<rect x="680" y="550" width="300" height="120" rx="12" fill="#fff" stroke="#1c1c1a" stroke-width="5"/>
+<text x="710" y="602" font-family="IBM Plex Mono, ui-monospace, SFMono-Regular, Menlo, monospace" font-size="30" font-weight="600" fill="#1c1c1a" text-anchor="start" opacity="1">bio-LLM 3</text>
+<text x="710" y="645" font-family="IBM Plex Mono, ui-monospace, SFMono-Regular, Menlo, monospace" font-size="28" font-weight="500" fill="#1c1c1a" text-anchor="start" opacity="0.7">answer: C</text>
+<polyline points="540,450 610,450 610,610 670,610" fill="none" stroke="#1c1c1a" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="650.6931836384118,620.5473618492924 670,610 650.6931836384118,599.4526381507076" fill="none" stroke="#1c1c1a" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="990,610 1060,610 1060,450 1120,450" fill="none" stroke="#1c1c1a" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="1272" cy="462" r="140" fill="#cdbaf0"/>
+<circle cx="1260" cy="450" r="140" fill="#b2e8d4" stroke="#1c1c1a" stroke-width="5"/>
+<text x="1260" y="430" font-family="IBM Plex Mono, ui-monospace, SFMono-Regular, Menlo, monospace" font-size="30" font-weight="500" fill="#1c1c1a" text-anchor="middle" opacity="0.7">vote</text>
+<text x="1260" y="500" font-family="IBM Plex Mono, ui-monospace, SFMono-Regular, Menlo, monospace" font-size="64" font-weight="700" fill="#1c1c1a" text-anchor="middle" opacity="1">B ✓</text>
+</svg>

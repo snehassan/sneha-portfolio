@@ -1,40 +1,41 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="800" height="450" viewBox="0 0 800 450">
-  <defs>
-    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" style="stop-color:#0f1424"/>
-      <stop offset="100%" style="stop-color:#161b2e"/>
-    </linearGradient>
-  </defs>
-  <rect width="800" height="450" fill="url(#bg)"/>
-
-  <!-- agent -->
-  <circle cx="150" cy="160" r="44" fill="#1e2747" stroke="#60a5fa" stroke-width="3"/>
-  <text x="150" y="166" text-anchor="middle" fill="#93c5fd" font-family="ui-monospace, monospace" font-size="15" font-weight="600">agent</text>
-  <!-- lessons going out -->
-  <g font-family="ui-monospace, monospace" font-size="11">
-    <rect x="228" y="104" width="120" height="30" rx="6" fill="#60a5fa" opacity="0.2"/><text x="240" y="123" fill="#bfdbfe">lesson #17</text>
-    <rect x="228" y="145" width="120" height="30" rx="6" fill="#60a5fa" opacity="0.2"/><text x="240" y="164" fill="#bfdbfe">lesson #18</text>
-    <rect x="228" y="186" width="120" height="30" rx="6" fill="#f87171" opacity="0.22"/><text x="240" y="205" fill="#fecaca">lesson #19 ⚠</text>
-  </g>
-  <!-- debate panel -->
-  <g>
-    <circle cx="420" cy="118" r="20" fill="#312e81" stroke="#a78bfa" stroke-width="2"/>
-    <circle cx="470" cy="160" r="20" fill="#312e81" stroke="#a78bfa" stroke-width="2"/>
-    <circle cx="420" cy="202" r="20" fill="#312e81" stroke="#a78bfa" stroke-width="2"/>
-    <path d="M438 126 L 452 150 M 452 170 L 438 194 M 420 138 L 420 182" stroke="#6d5fc7" stroke-width="2" stroke-dasharray="3 4"/>
-    <text x="445" y="250" text-anchor="middle" fill="#a5a3d9" font-family="ui-monospace, monospace" font-size="11" letter-spacing="1">DEBATE</text>
-  </g>
-  <!-- memory -->
-  <g font-family="ui-monospace, monospace" font-size="11">
-    <rect x="548" y="96" width="150" height="150" rx="10" fill="none" stroke="#34d399" stroke-width="2"/>
-    <text x="623" y="118" text-anchor="middle" fill="#6ee7b7" letter-spacing="1">MEMORY</text>
-    <rect x="562" y="130" width="122" height="24" rx="5" fill="#34d399" opacity="0.25"/><text x="574" y="146" fill="#a7f3d0">✓ lesson #17</text>
-    <rect x="562" y="162" width="122" height="24" rx="5" fill="#34d399" opacity="0.25"/><text x="574" y="178" fill="#a7f3d0">✓ lesson #18</text>
-    <rect x="562" y="194" width="122" height="24" rx="5" fill="none" stroke="#f87171" stroke-dasharray="4 3"/><text x="574" y="210" fill="#fca5a5">✗ #19 rejected</text>
-  </g>
-  <path d="M352 160 L 396 160" stroke="#3b4670" stroke-width="2"/>
-  <path d="M494 160 L 544 160" stroke="#3b4670" stroke-width="2"/>
-
-  <text x="400" y="342" text-anchor="middle" fill="#c7d2fe" font-family="system-ui, sans-serif" font-size="28" font-weight="600">Validated Agent Memory</text>
-  <text x="400" y="374" text-anchor="middle" fill="#6f7aa8" font-family="system-ui, sans-serif" font-size="14">Only remember the lessons a panel of models agrees are right</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900">
+<rect width="1600" height="900" fill="#ece4fb"/>
+<pattern id="d" width="40" height="40" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="2" fill="#1c1c1a" opacity="0.07"/></pattern>
+<rect width="1600" height="900" fill="url(#d)"/>
+<circle cx="282" cy="462" r="120" fill="#cdbaf0"/>
+<circle cx="270" cy="450" r="120" fill="#fff" stroke="#1c1c1a" stroke-width="5"/>
+<text x="270" y="462" font-family="IBM Plex Mono, ui-monospace, SFMono-Regular, Menlo, monospace" font-size="44" font-weight="600" fill="#1c1c1a" text-anchor="middle" opacity="1">agent</text>
+<rect x="484" y="294" width="280" height="90" rx="10" fill="#cdbaf0"/>
+<rect x="470" y="280" width="280" height="90" rx="10" fill="#fff" stroke="#1c1c1a" stroke-width="5"/>
+<text x="500" y="338" font-family="IBM Plex Mono, ui-monospace, SFMono-Regular, Menlo, monospace" font-size="32" font-weight="500" fill="#1c1c1a" text-anchor="start" opacity="1">lesson 17</text>
+<rect x="484" y="424" width="280" height="90" rx="10" fill="#cdbaf0"/>
+<rect x="470" y="410" width="280" height="90" rx="10" fill="#fff" stroke="#1c1c1a" stroke-width="5"/>
+<text x="500" y="468" font-family="IBM Plex Mono, ui-monospace, SFMono-Regular, Menlo, monospace" font-size="32" font-weight="500" fill="#1c1c1a" text-anchor="start" opacity="1">lesson 18</text>
+<rect x="470" y="540" width="280" height="90" rx="10" fill="#f5c3d8" stroke="#1c1c1a" stroke-width="5"/>
+<text x="500" y="598" font-family="IBM Plex Mono, ui-monospace, SFMono-Regular, Menlo, monospace" font-size="32" font-weight="500" fill="#1c1c1a" text-anchor="start" opacity="1">lesson 19 !</text>
+<polyline points="390,450 460,450" fill="none" stroke="#1c1c1a" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="440.6931836384118,460.5473618492925 460,450 440.6931836384118,439.4526381507075" fill="none" stroke="#1c1c1a" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="930" cy="320" r="62" fill="#cdbaf0" stroke="#1c1c1a" stroke-width="5"/>
+<text x="930" y="334" font-family="IBM Plex Mono, ui-monospace, SFMono-Regular, Menlo, monospace" font-size="40" font-weight="600" fill="#1c1c1a" text-anchor="middle" opacity="1">A</text>
+<circle cx="1050" cy="450" r="62" fill="#cdbaf0" stroke="#1c1c1a" stroke-width="5"/>
+<text x="1050" y="464" font-family="IBM Plex Mono, ui-monospace, SFMono-Regular, Menlo, monospace" font-size="40" font-weight="600" fill="#1c1c1a" text-anchor="middle" opacity="1">B</text>
+<circle cx="930" cy="580" r="62" fill="#cdbaf0" stroke="#1c1c1a" stroke-width="5"/>
+<text x="930" y="594" font-family="IBM Plex Mono, ui-monospace, SFMono-Regular, Menlo, monospace" font-size="40" font-weight="600" fill="#1c1c1a" text-anchor="middle" opacity="1">C</text>
+<polyline points="965,370 1010,405" fill="none" stroke="#1c1c1a" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="14 10"/>
+<polyline points="1010,495 965,530" fill="none" stroke="#1c1c1a" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="14 10"/>
+<polyline points="930,385 930,515" fill="none" stroke="#1c1c1a" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="14 10"/>
+<polyline points="760,450 855,450" fill="none" stroke="#1c1c1a" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="835.6931836384118,460.5473618492925 855,450 835.6931836384118,439.4526381507075" fill="none" stroke="#1c1c1a" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="990" y="700" font-family="IBM Plex Mono, ui-monospace, SFMono-Regular, Menlo, monospace" font-size="28" font-weight="600" fill="#1c1c1a" text-anchor="middle" opacity="0.7">DEBATE</text>
+<rect x="1194" y="244" width="320" height="440" rx="12" fill="#b2e8d4"/>
+<rect x="1180" y="230" width="320" height="440" rx="12" fill="#fff" stroke="#1c1c1a" stroke-width="5"/>
+<text x="1340" y="290" font-family="IBM Plex Mono, ui-monospace, SFMono-Regular, Menlo, monospace" font-size="28" font-weight="600" fill="#1c1c1a" text-anchor="middle" opacity="0.7">MEMORY</text>
+<rect x="1210" y="320" width="260" height="80" rx="8" fill="#b2e8d4" stroke="#1c1c1a" stroke-width="4"/>
+<text x="1235" y="372" font-family="IBM Plex Mono, ui-monospace, SFMono-Regular, Menlo, monospace" font-size="30" font-weight="500" fill="#1c1c1a" text-anchor="start" opacity="1">✓ lesson 17</text>
+<rect x="1210" y="425" width="260" height="80" rx="8" fill="#b2e8d4" stroke="#1c1c1a" stroke-width="4"/>
+<text x="1235" y="477" font-family="IBM Plex Mono, ui-monospace, SFMono-Regular, Menlo, monospace" font-size="30" font-weight="500" fill="#1c1c1a" text-anchor="start" opacity="1">✓ lesson 18</text>
+<rect x="1210" y="530" width="260" height="80" rx="8" fill="#fff" stroke="#1c1c1a" stroke-width="4" stroke-dasharray="14 10"/>
+<text x="1235" y="582" font-family="IBM Plex Mono, ui-monospace, SFMono-Regular, Menlo, monospace" font-size="30" font-weight="500" fill="#e0607e" text-anchor="start" opacity="1">✗ lesson 19</text>
+<polyline points="1120,450 1170,450" fill="none" stroke="#1c1c1a" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="1150.6931836384117,460.5473618492925 1170,450 1150.6931836384117,439.4526381507075" fill="none" stroke="#1c1c1a" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
 </svg>

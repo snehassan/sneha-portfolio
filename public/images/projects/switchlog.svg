@@ -1,34 +1,36 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="800" height="450" viewBox="0 0 800 450">
-  <defs>
-    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" style="stop-color:#1a1410"/>
-      <stop offset="100%" style="stop-color:#221a14"/>
-    </linearGradient>
-  </defs>
-  <rect width="800" height="450" fill="url(#bg)"/>
-
-  <!-- terminal -->
-  <rect x="150" y="66" width="330" height="196" rx="10" fill="#120e0b" stroke="#3a2c22" stroke-width="2"/>
-  <circle cx="172" cy="86" r="5" fill="#f87171"/><circle cx="190" cy="86" r="5" fill="#fbbf24"/><circle cx="208" cy="86" r="5" fill="#34d399"/>
-  <text x="170" y="126" fill="#fbbf24" font-family="ui-monospace, monospace" font-size="14">$ switchlog save</text>
-  <text x="170" y="150" fill="#d6c3ad" font-family="ui-monospace, monospace" font-size="13">  doing: fix auth bug</text>
-  <text x="170" y="172" fill="#d6c3ad" font-family="ui-monospace, monospace" font-size="13">  next:  write the test</text>
-  <text x="170" y="194" fill="#8a7462" font-family="ui-monospace, monospace" font-size="13">  saved ✓ snapshot #42</text>
-  <text x="170" y="228" fill="#fbbf24" font-family="ui-monospace, monospace" font-size="14">$ switchlog resume</text>
-  <rect x="330" y="216" width="9" height="16" fill="#fbbf24" opacity="0.8"/>
-
-  <!-- four ways -->
-  <g font-family="ui-monospace, monospace" font-size="14" font-weight="600" text-anchor="middle">
-    <rect x="530" y="70" width="120" height="38" rx="19" fill="#fbbf24" opacity="0.22"/><text x="590" y="94" fill="#fcd34d">pip</text>
-    <rect x="530" y="118" width="120" height="38" rx="19" fill="#fb923c" opacity="0.22"/><text x="590" y="142" fill="#fdba74">snap</text>
-    <rect x="530" y="166" width="120" height="38" rx="19" fill="#f87171" opacity="0.22"/><text x="590" y="190" fill="#fca5a5">rock</text>
-    <rect x="530" y="214" width="120" height="38" rx="19" fill="#a8a29e" opacity="0.18" stroke="#a8a29e" stroke-dasharray="4 4"/><text x="590" y="238" fill="#d6d3d1">charm</text>
-  </g>
-  <path d="M488 164 C 505 164, 510 120, 526 89" fill="none" stroke="#5a4636" stroke-width="2"/>
-  <path d="M488 164 L 526 137" fill="none" stroke="#5a4636" stroke-width="2"/>
-  <path d="M488 164 L 526 185" fill="none" stroke="#5a4636" stroke-width="2"/>
-  <path d="M488 164 C 505 164, 510 210, 526 233" fill="none" stroke="#5a4636" stroke-width="2" stroke-dasharray="4 4"/>
-
-  <text x="400" y="342" text-anchor="middle" fill="#fcd9a8" font-family="system-ui, sans-serif" font-size="28" font-weight="600">switchlog</text>
-  <text x="400" y="374" text-anchor="middle" fill="#8a7462" font-family="system-ui, sans-serif" font-size="14">Save where you were before you switch. Shipped four ways.</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900">
+<rect width="1600" height="900" fill="#fcecdc"/>
+<pattern id="d" width="40" height="40" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="2" fill="#1c1c1a" opacity="0.07"/></pattern>
+<rect width="1600" height="900" fill="url(#d)"/>
+<rect x="184" y="204" width="800" height="520" rx="16" fill="#f5d3b0"/>
+<rect x="170" y="190" width="800" height="520" rx="16" fill="#1c1c1a" stroke="#1c1c1a" stroke-width="5"/>
+<circle cx="215" cy="235" r="11" fill="#e0607e"/>
+<circle cx="255" cy="235" r="11" fill="#f0b429"/>
+<circle cx="295" cy="235" r="11" fill="#5aa469"/>
+<text x="220" y="320" font-family="IBM Plex Mono, ui-monospace, SFMono-Regular, Menlo, monospace" font-size="36" font-weight="500" fill="#f3e6a3" text-anchor="start" opacity="1">$ switchlog save</text>
+<text x="220" y="372" font-family="IBM Plex Mono, ui-monospace, SFMono-Regular, Menlo, monospace" font-size="36" font-weight="500" fill="#efe8dc" text-anchor="start" opacity="1">  doing  fix auth bug</text>
+<text x="220" y="424" font-family="IBM Plex Mono, ui-monospace, SFMono-Regular, Menlo, monospace" font-size="36" font-weight="500" fill="#efe8dc" text-anchor="start" opacity="1">  next   write the test</text>
+<text x="220" y="476" font-family="IBM Plex Mono, ui-monospace, SFMono-Regular, Menlo, monospace" font-size="36" font-weight="500" fill="#b2e8d4" text-anchor="start" opacity="1">  saved ✓</text>
+<text x="220" y="580" font-family="IBM Plex Mono, ui-monospace, SFMono-Regular, Menlo, monospace" font-size="36" font-weight="500" fill="#f3e6a3" text-anchor="start" opacity="1">$ switchlog resume</text>
+<text x="220" y="632" font-family="IBM Plex Mono, ui-monospace, SFMono-Regular, Menlo, monospace" font-size="36" font-weight="500" fill="#efe8dc" text-anchor="start" opacity="1">  → fix auth bug</text>
+<rect x="620" y="546" width="20" height="40" fill="#f3e6a3"/>
+<rect x="1134" y="204" width="300" height="92" rx="46" fill="#e8cfb2"/>
+<rect x="1120" y="190" width="300" height="92" rx="46" fill="#f3e6a3" stroke="#1c1c1a" stroke-width="5"/>
+<text x="1270" y="250" font-family="IBM Plex Mono, ui-monospace, SFMono-Regular, Menlo, monospace" font-size="38" font-weight="600" fill="#1c1c1a" text-anchor="middle" opacity="1">pip</text>
+<polyline points="980,450 1050,450 1050,236 1110,236" fill="none" stroke="#1c1c1a" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="1090.6931836384117,246.54736184929246 1110,236 1090.6931836384117,225.45263815070754" fill="none" stroke="#1c1c1a" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="1134" y="339" width="300" height="92" rx="46" fill="#e8cfb2"/>
+<rect x="1120" y="325" width="300" height="92" rx="46" fill="#f5d3b0" stroke="#1c1c1a" stroke-width="5"/>
+<text x="1270" y="385" font-family="IBM Plex Mono, ui-monospace, SFMono-Regular, Menlo, monospace" font-size="38" font-weight="600" fill="#1c1c1a" text-anchor="middle" opacity="1">snap</text>
+<polyline points="980,450 1050,450 1050,371 1110,371" fill="none" stroke="#1c1c1a" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="1090.6931836384117,381.5473618492925 1110,371 1090.6931836384117,360.4526381507075" fill="none" stroke="#1c1c1a" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="1134" y="474" width="300" height="92" rx="46" fill="#e8cfb2"/>
+<rect x="1120" y="460" width="300" height="92" rx="46" fill="#f5c3d8" stroke="#1c1c1a" stroke-width="5"/>
+<text x="1270" y="520" font-family="IBM Plex Mono, ui-monospace, SFMono-Regular, Menlo, monospace" font-size="38" font-weight="600" fill="#1c1c1a" text-anchor="middle" opacity="1">rock</text>
+<polyline points="980,450 1050,450 1050,506 1110,506" fill="none" stroke="#1c1c1a" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="1090.6931836384117,516.5473618492924 1110,506 1090.6931836384117,495.4526381507075" fill="none" stroke="#1c1c1a" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="1120" y="595" width="300" height="92" rx="46" fill="#fff" stroke="#1c1c1a" stroke-width="5" stroke-dasharray="14 10"/>
+<text x="1270" y="655" font-family="IBM Plex Mono, ui-monospace, SFMono-Regular, Menlo, monospace" font-size="38" font-weight="600" fill="#1c1c1a" text-anchor="middle" opacity="1">charm</text>
+<polyline points="980,450 1050,450 1050,641 1110,641" fill="none" stroke="#1c1c1a" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="14 10"/>
+<polyline points="1090.6931836384117,651.5473618492924 1110,641 1090.6931836384117,630.4526381507076" fill="none" stroke="#1c1c1a" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
 </svg>
