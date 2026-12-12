@@ -5,7 +5,7 @@ import { timingSafeEqual } from "crypto";
  * Saves the "currently working on" list by committing data/current.json back
  * to GitHub. Vercel sees the push and redeploys, so the change goes live in ~40s.
  *
- * Uses the same environment variables as the scribbles editor:
+ * Uses the same environment variables as the blog editor:
  *   ADMIN_PASSWORD, GITHUB_TOKEN, GITHUB_REPO (optional)
  */
 
