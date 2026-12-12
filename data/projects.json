@@ -121,6 +121,91 @@
       "homeLine": "VR assistive therapy, incubated at CMU"
     },
     {
+      "slug": "validated-agent-memory",
+      "title": "Validated Agent Memory",
+      "kind": "Research",
+      "org": "Independent research, CMU xulab GPU cluster",
+      "result": "Agent memory that only keeps lessons approved by a multi-model debate",
+      "body": "This research prototype asks whether AI agents improve more reliably when they only remember lessons that have been checked for correctness. A Qwen2.5-Coder 7B agent works through MBPP programming tasks in order and writes a short lesson after each one. I compare three versions: no memory, every lesson stored, and only lessons that a panel of models approves after debating whether each one is correct. I also stress-test memory by injecting deliberately wrong lessons, and I compare ways to prune memory as it grows. Work in progress.",
+      "tags": [
+        "Python",
+        "vLLM",
+        "LLM agents",
+        "Multi-model debate",
+        "Agent memory"
+      ],
+      "link": "https://github.com/snehassan/validated-memory",
+      "img": "/images/projects/validated-agent-memory.svg",
+      "alt": "Diagram: an agent's lessons pass through a debate between three models, and only approved lessons enter memory",
+      "shadow": "lavender",
+      "featured": false,
+      "home": false,
+      "homeLine": "",
+      "keywords": [
+        "memory",
+        "debate",
+        "self-improving",
+        "poisoning"
+      ]
+    },
+    {
+      "slug": "switchlog",
+      "title": "switchlog",
+      "kind": "Side project",
+      "org": "Personal, open source",
+      "result": "One Python tool shipped as a pip package, a snap and a rock · 17 tests",
+      "body": "Before you switch tasks, switchlog saves a quick snapshot of what you were doing, your next step, and any notes, links and tags. When you come back, you pick up from that snapshot. You can use it from a CLI or a small Tkinter desktop app, and it stores everything in local SQLite. An optional sync API built with FastAPI lets you push snapshots from one machine and pull them on another. It uses bearer-token auth and runs on PostgreSQL or SQLite. I'm writing a blog series about shipping this one tool four ways: pip, snap, rock and charm.",
+      "tags": [
+        "Python",
+        "FastAPI",
+        "SQLite",
+        "PostgreSQL",
+        "Snapcraft",
+        "Rockcraft",
+        "Juju"
+      ],
+      "link": "https://github.com/snehassan/switchlog",
+      "img": "/images/projects/switchlog.svg",
+      "alt": "A terminal saving a switchlog snapshot, with pip, snap, rock and charm packages branching off",
+      "shadow": "peach",
+      "featured": false,
+      "home": false,
+      "homeLine": "",
+      "keywords": [
+        "context switching",
+        "focus",
+        "snapshot",
+        "resume"
+      ]
+    },
+    {
+      "slug": "notebuddy",
+      "title": "NoteBuddy",
+      "kind": "Side project",
+      "org": "Personal, macOS and iPad",
+      "result": "Ask Claude about the note you're writing, in any app, with one hotkey",
+      "body": "NoteBuddy is a small macOS menu bar helper that works alongside any notes app. You press Cmd+Shift+Space and ask a question, and Claude answers using the note you're currently writing. It reads the focused text field through the Accessibility API only when you press the hotkey. It skips password fields, keeps your API key in the Keychain, and discards the captured text when the panel closes. I've tested it in TextEdit, Apple Notes and Notion. An iPad version reads Apple Pencil handwriting from Notes and Notability.",
+      "tags": [
+        "Swift",
+        "SwiftUI",
+        "macOS Accessibility API",
+        "Claude API"
+      ],
+      "link": "https://github.com/snehassan/AI-note-helper-agent",
+      "img": "/images/projects/notebuddy.svg",
+      "alt": "A notes window with a NoteBuddy question panel floating over it",
+      "shadow": "pink",
+      "featured": false,
+      "home": false,
+      "homeLine": "",
+      "keywords": [
+        "notes",
+        "hotkey",
+        "menu bar",
+        "privacy"
+      ]
+    },
+    {
       "slug": "vending-analytics",
       "title": "Vending Analytics",
       "kind": "Industry",
@@ -234,6 +319,34 @@
       "featured": false,
       "home": false,
       "homeLine": ""
+    },
+    {
+      "slug": "favourite-places",
+      "title": "Favourite Places",
+      "kind": "Side project",
+      "org": "Personal",
+      "result": "5 cities drawn as round 1 km maps from OpenStreetMap",
+      "body": "I made this after lunch one day when I was bored. It's a set of round, poster-style maps of places I love: Fort Kochi, The Point in Pittsburgh, Washington Square in New York, the Rialto in Venice, and Fort & CSMT in Mumbai. The script pulls street and building data from OpenStreetMap with prettymapp and rotates through several Overpass servers when they're busy. It also includes a custom \"Lagoon\" colour style that I made by shifting the hues of a built-in style. Each map is saved as a 300 dpi PNG.",
+      "tags": [
+        "Python",
+        "OpenStreetMap",
+        "prettymapp",
+        "matplotlib"
+      ],
+      "link": "https://github.com/snehassan/favourite-places",
+      "img": "/images/projects/favourite-places-kochi.jpg",
+      "alt": "Round street map of Fort Kochi in green, cream and yellow tones",
+      "shadow": "mint",
+      "featured": false,
+      "home": false,
+      "homeLine": "",
+      "keywords": [
+        "maps",
+        "kochi",
+        "venice",
+        "travel",
+        "cities"
+      ]
     },
     {
       "slug": "youjam",
