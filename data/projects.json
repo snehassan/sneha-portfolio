@@ -1,12 +1,12 @@
 {
   "projects": [
     {
-      "slug": "validated-agent-memory",
-      "title": "Validated Agent Memory",
+      "slug": "self-judging-agent",
+      "title": "Self Judging Agent",
       "kind": "Research",
-      "org": "Independent research, CMU xulab GPU cluster",
+      "org": "Independent research",
       "result": "Agent memory that only keeps lessons approved by a multi-model debate",
-      "body": "This research prototype asks whether AI agents improve more reliably when they only remember lessons that have been checked for correctness. A Qwen2.5-Coder 7B agent works through MBPP programming tasks in order and writes a short lesson after each one. I compare three versions: no memory, every lesson stored, and only lessons that a panel of models approves after debating whether each one is correct. I also stress-test memory by injecting deliberately wrong lessons, and I compare ways to prune memory as it grows. Work in progress.",
+      "body": "Long conversations don't fit in a model's working context, so an agent has to compact what it has seen, and something gets lost. This project asks which memory designs lose the right information, and whether an agent that judges its own memory (alone or by debating with other models) keeps more of what matters.",
       "tags": [
         "Python",
         "vLLM",
@@ -14,7 +14,7 @@
         "Multi-model debate",
         "Agent memory"
       ],
-      "link": "https://github.com/snehassan/validated-memory",
+      "link": "https://github.com/snehassan/self-judging-agent",
       "img": "/images/projects/validated-agent-memory.svg",
       "alt": "Diagram: an agent's lessons pass through a debate between three models, and only approved lessons enter memory",
       "shadow": "lavender",
