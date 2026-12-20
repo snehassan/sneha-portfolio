@@ -1,42 +1,51 @@
 [
   {
     "slug": "whatsapp-encryption",
-    "title": "How WhatsApp Keeps Your Chats Private",
+    "title": "WhatsApp End-to-End Encryption: How Does It Work?",
     "date": "2026-12-20",
     "summary": "A hand-drawn, eight-page zine on the Signal protocol: identity keys, session keys, message encryption, and what WhatsApp can and can't see.",
-    "tags": ["security", "encryption", "signal protocol", "whatsapp"],
+    "tags": [
+      "security",
+      "encryption",
+      "signal protocol",
+      "whatsapp"
+    ],
     "shadow": "blue",
     "pages": [
       {
         "src": "/zines/whatsapp-encryption/01.webp",
-        "text": "Someone says \"We need to talk!!\" on their phone. The message travels over the Signal encryption protocol: encryption happens on your phone, decryption on your partner's phone. 3 components: 1. Identity verification: stops impersonation, keeps it legitimate. 2. Session key generation: a secure connection between the two people. 3. Message encryption: private conversations."
+        "text": "WhatsApp end-to-end encryption: how does it work??"
       },
       {
         "src": "/zines/whatsapp-encryption/02.webp",
-        "text": "Identity verification, step 1. A sets up WhatsApp. This generates a public-private key pair. Private identity key: secure on A's device, won't be shared with anyone. Public identity key: shared with other users. Why? To authenticate the user's identity. Private key: on A's phone (and on B's phone for B). Public key: shared with WhatsApp servers."
+        "text": "Someone says \"We need to talk!!\" on their phone. The message travels over the Signal encryption protocol: encryption happens on your phone, decryption on your partner's phone. 3 components: 1. Identity verification: stops impersonation, keeps it legitimate. 2. Session key generation: a secure connection between the two people. 3. Message encryption: private conversations."
       },
       {
         "src": "/zines/whatsapp-encryption/03.webp",
-        "text": "Identity verification, step 2. A says \"I need to talk to you now!\" and B says \"ok\". A sends a message plus A's public identity key; B replies with a message plus B's public identity key. Verify, verify, verify. WhatsApp provides a security code to help users verify the authenticity of the public keys, like a fingerprint of the user's public identity key. Step 3: A's phone shows B's security code and B's phone shows A's security code. If the security codes match, communication is secure!"
+        "text": "Identity verification, step 1. A sets up WhatsApp. This generates a public-private key pair. Private identity key: secure on A's device, won't be shared with anyone. Public identity key: shared with other users. Why? To authenticate the user's identity. Private key: on A's phone (and on B's phone for B). Public key: shared with WhatsApp servers."
       },
       {
         "src": "/zines/whatsapp-encryption/04.webp",
-        "text": "Session key generation, step 1. Before generating the session key, public keys are exchanged. A has something due today and opens a session with B. 1. Identity key pair: a long-term key to verify identity. 2. Signed pre-key pair: a pre-generated key pair signed using the user's private key. 3. One-time pre-key: a disposable public key to ensure session uniqueness. A sends B their public identity key, public signed pre-key and one-time pre-key, and B sends back its public keys."
+        "text": "Identity verification, step 2. A says \"I need to talk to you now!\" and B says \"ok\". A sends a message plus A's public identity key; B replies with a message plus B's public identity key. Verify, verify, verify. WhatsApp provides a security code to help users verify the authenticity of the public keys, like a fingerprint of the user's public identity key. Step 3: A's phone shows B's security code and B's phone shows A's security code. If the security codes match, communication is secure!"
       },
       {
         "src": "/zines/whatsapp-encryption/05.webp",
-        "text": "Session key generation, step 2: verify, verify, verify. A verifies B's signed pre-key using B's public identity key, and B does the same for A. The private and public keys are used to create a shared session key: private identity key plus public identity key equals shared session key. Next page for further details."
+        "text": "Session key generation, step 1. Before generating the session key, public keys are exchanged. A has something due today and opens a session with B. 1. Identity key pair: a long-term key to verify identity. 2. Signed pre-key pair: a pre-generated key pair signed using the user's private key. 3. One-time pre-key: a disposable public key to ensure session uniqueness. A sends B their public identity key, public signed pre-key and one-time pre-key, and B sends back its public keys."
       },
       {
         "src": "/zines/whatsapp-encryption/06.webp",
-        "text": "Session key generation. B asks, \"What did you want to talk about?\" A combines A's private key with B's public signed pre-key to get a partial key, and A's private key with B's public one-time pre-key to ensure uniqueness. B combines B's private key with A's public signed pre-key, and B's private key with A's public one-time pre-key. Step 3: tough math time. Both perform calculations to derive the same shared session key."
+        "text": "Session key generation, step 2: verify, verify, verify. A verifies B's signed pre-key using B's public identity key, and B does the same for A. The private and public keys are used to create a shared session key: private identity key plus public identity key equals shared session key. Next page for further details."
       },
       {
         "src": "/zines/whatsapp-encryption/07.webp",
-        "text": "Message encryption. The sender writes \"Hello!!\". It is combined with the session key into ciphertext plus a nonce, which travels as scrambled characters. The recipient receives the cipher and nonce, combines them with the session key, and gets \"Hello!!\" back, then replies \"Hi...\"."
+        "text": "Session key generation. B asks, \"What did you want to talk about?\" A combines A's private key with B's public signed pre-key to get a partial key, and A's private key with B's public one-time pre-key to ensure uniqueness. B combines B's private key with A's public signed pre-key, and B's private key with A's public one-time pre-key. Step 3: tough math time. Both perform calculations to derive the same shared session key."
       },
       {
         "src": "/zines/whatsapp-encryption/08.webp",
+        "text": "Message encryption. The sender writes \"Hello!!\". It is combined with the session key into ciphertext plus a nonce, which travels as scrambled characters. The recipient receives the cipher and nonce, combines them with the session key, and gets \"Hello!!\" back, then replies \"Hi...\"."
+      },
+      {
+        "src": "/zines/whatsapp-encryption/09.webp",
         "text": "What can WhatsApp see? It can see who you talk to, when, how often, your phone number, your profile photo and where you are. It can't see your messages, photos, voice notes or calls."
       }
     ]
