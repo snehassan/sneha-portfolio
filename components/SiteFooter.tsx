@@ -10,6 +10,7 @@ export function SiteFooter({ links = true }: { links?: boolean }) {
         <Link href="/">Home</Link>
         <Link href="/projects">Projects</Link>
         <Link href="/blog">Blog</Link>
+        <Link href="/zines">Zines</Link>
         <Link href="/bookshelf">Bookshelf</Link>
         <Link href="/pet">Pet</Link>
         <Link href="/guestbook">Guestbook</Link>
