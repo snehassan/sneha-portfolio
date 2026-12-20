@@ -121,7 +121,8 @@ export default function Home() {
         ))}
       </ul>
       <p style={{ margin: "0 0 20px" }}>
-        More on the <Link href="/blog">blog</Link>, what I&apos;m reading on the{" "}
+        More on the <Link href="/blog">blog</Link>, hand-drawn{" "}
+        <Link href="/zines">zines</Link>, what I&apos;m reading on the{" "}
         <Link href="/bookshelf">bookshelf</Link>, and a little{" "}
         <Link href="/pet">pet</Link> that needs feeding. Say hi on the{" "}
         <Link href="/guestbook">guestbook</Link>.
