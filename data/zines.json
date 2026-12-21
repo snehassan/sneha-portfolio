@@ -49,5 +49,48 @@
         "text": "What can WhatsApp see? It can see who you talk to, when, how often, your phone number, your profile photo and where you are. It can't see your messages, photos, voice notes or calls."
       }
     ]
+  },
+  {
+    "slug": "getting-started-with-juju",
+    "title": "Getting Started with Juju in 15 Mins",
+    "date": "2026-12-21",
+    "summary": "A hand-drawn, seven-page zine for Juju beginners: what Juju and charms are, the vocab, setting up MicroK8s, and deploying and connecting PostgreSQL, plus the things that confused me.",
+    "tags": [
+      "juju",
+      "kubernetes",
+      "canonical",
+      "devops"
+    ],
+    "shadow": "peach",
+    "pages": [
+      {
+        "src": "/zines/getting-started-with-juju/01.webp",
+        "text": "Getting started with Juju in 15 mins: a tech zine. A stick figure surrounded by databases, a lock, files and code says \"aah so much to do\". Try Juju!"
+      },
+      {
+        "src": "/zines/getting-started-with-juju/02.webp",
+        "text": "\"What is Juju?\" Juju is a tool that installs, connects and runs software for you, so you don't have to set up each piece by hand, using charms. Say what you want and it handles the how. \"Oh wait, really!!?\" Yes, you can create a working app connected to its database!!"
+      },
+      {
+        "src": "/zines/getting-started-with-juju/03.webp",
+        "text": "\"Oh, I don't even know the vocab, bro.\" The user talks to the client, the client talks to the controller, and the controller works with the cloud and Charmhub. 1. Client: the juju command line tool you type commands into. 2. Cloud: where things run. 3. Controller: Juju's brain. 4. Charmhub: the store where charms are published."
+      },
+      {
+        "src": "/zines/getting-started-with-juju/04.webp",
+        "text": "Set up. With this setup, you will have a Kubernetes cluster and Juju ready. Charm: a package of operational know-how for a piece of software. What do you need? Ubuntu 24.04, a machine with 4 CPUs, 8 GB RAM and a 50 GB disk. You hand Juju Postgres plus instructions. Too much jargon time: sudo snap install microk8s --classic; sudo microk8s enable dns hostpath-storage; sudo snap install juju --channel=3.6; sudo microk8s config | juju add-k8s my-k8s --client"
+      },
+      {
+        "src": "/zines/getting-started-with-juju/05.webp",
+        "text": "Bootstrap: creates the controller on the cloud. juju bootstrap my-k8s my-ctrl. add-model: creates a workspace for one project. juju add-model chat"
+      },
+      {
+        "src": "/zines/getting-started-with-juju/06.webp",
+        "text": "deploy: grabs a charm and runs it. juju deploy postgresql-k8s. integrate: connects two apps; they swap passwords and addresses for you. juju integrate charm_name-k8s postgresql-k8s. You'll know it worked when juju status shows active."
+      },
+      {
+        "src": "/zines/getting-started-with-juju/07.webp",
+        "text": "Things that confused me, so don't let them confuse you. 1. A charm and your Juju version may not be compatible. What to do: check with juju info <charm>. 2. integrate can fail if an app has several possible connections. Be specific: postgresql-k8s:database"
+      }
+    ]
   }
 ]
