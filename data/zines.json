@@ -3,7 +3,7 @@
     "slug": "whatsapp-encryption",
     "title": "WhatsApp End-to-End Encryption: How Does It Work?",
     "date": "2026-12-20",
-    "summary": "A hand-drawn, eight-page zine on the Signal protocol: identity keys, session keys, message encryption, and what WhatsApp can and can't see.",
+    "summary": "A hand-drawn zine on the Signal protocol: identity keys, session keys, message encryption, and what WhatsApp can and can't see.",
     "tags": [
       "security",
       "encryption",
@@ -54,7 +54,7 @@
     "slug": "getting-started-with-juju",
     "title": "Getting Started with Juju in 15 Mins",
     "date": "2026-12-21",
-    "summary": "A hand-drawn, seven-page zine for Juju beginners: what Juju and charms are, the vocab, setting up MicroK8s, and deploying and connecting PostgreSQL, plus the things that confused me.",
+    "summary": "A hand-drawn zine for Juju beginners: what Juju and charms are, the vocab, setting up MicroK8s, and deploying and connecting PostgreSQL, plus the things that confused me.",
     "tags": [
       "juju",
       "kubernetes",
