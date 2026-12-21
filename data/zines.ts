@@ -5,7 +5,7 @@ import data from "./zines.json";
  * public/zines/<slug>/ plus an entry here. `text` is a transcript of the
  * page, used as alt text, for screen readers and for search engines.
  */
-export type ZinePage = { src: string; text: string };
+export type ZinePage = { src: string; text: string; w: number; h: number };
 export type Zine = {
   slug: string;
   title: string;

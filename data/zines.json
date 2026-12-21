@@ -14,39 +14,57 @@
     "pages": [
       {
         "src": "/zines/whatsapp-encryption/01.webp",
-        "text": "WhatsApp end-to-end encryption: how does it work??"
+        "text": "WhatsApp end-to-end encryption: how does it work??",
+        "w": 1080,
+        "h": 1350
       },
       {
         "src": "/zines/whatsapp-encryption/02.webp",
-        "text": "Someone says \"We need to talk!!\" on their phone. The message travels over the Signal encryption protocol: encryption happens on your phone, decryption on your partner's phone. 3 components: 1. Identity verification: stops impersonation, keeps it legitimate. 2. Session key generation: a secure connection between the two people. 3. Message encryption: private conversations."
+        "text": "Someone says \"We need to talk!!\" on their phone. The message travels over the Signal encryption protocol: encryption happens on your phone, decryption on your partner's phone. 3 components: 1. Identity verification: stops impersonation, keeps it legitimate. 2. Session key generation: a secure connection between the two people. 3. Message encryption: private conversations.",
+        "w": 1080,
+        "h": 1350
       },
       {
         "src": "/zines/whatsapp-encryption/03.webp",
-        "text": "Identity verification, step 1. A sets up WhatsApp. This generates a public-private key pair. Private identity key: secure on A's device, won't be shared with anyone. Public identity key: shared with other users. Why? To authenticate the user's identity. Private key: on A's phone (and on B's phone for B). Public key: shared with WhatsApp servers."
+        "text": "Identity verification, step 1. A sets up WhatsApp. This generates a public-private key pair. Private identity key: secure on A's device, won't be shared with anyone. Public identity key: shared with other users. Why? To authenticate the user's identity. Private key: on A's phone (and on B's phone for B). Public key: shared with WhatsApp servers.",
+        "w": 1080,
+        "h": 1350
       },
       {
         "src": "/zines/whatsapp-encryption/04.webp",
-        "text": "Identity verification, step 2. A says \"I need to talk to you now!\" and B says \"ok\". A sends a message plus A's public identity key; B replies with a message plus B's public identity key. Verify, verify, verify. WhatsApp provides a security code to help users verify the authenticity of the public keys, like a fingerprint of the user's public identity key. Step 3: A's phone shows B's security code and B's phone shows A's security code. If the security codes match, communication is secure!"
+        "text": "Identity verification, step 2. A says \"I need to talk to you now!\" and B says \"ok\". A sends a message plus A's public identity key; B replies with a message plus B's public identity key. Verify, verify, verify. WhatsApp provides a security code to help users verify the authenticity of the public keys, like a fingerprint of the user's public identity key. Step 3: A's phone shows B's security code and B's phone shows A's security code. If the security codes match, communication is secure!",
+        "w": 1080,
+        "h": 1350
       },
       {
         "src": "/zines/whatsapp-encryption/05.webp",
-        "text": "Session key generation, step 1. Before generating the session key, public keys are exchanged. A has something due today and opens a session with B. 1. Identity key pair: a long-term key to verify identity. 2. Signed pre-key pair: a pre-generated key pair signed using the user's private key. 3. One-time pre-key: a disposable public key to ensure session uniqueness. A sends B their public identity key, public signed pre-key and one-time pre-key, and B sends back its public keys."
+        "text": "Session key generation, step 1. Before generating the session key, public keys are exchanged. A has something due today and opens a session with B. 1. Identity key pair: a long-term key to verify identity. 2. Signed pre-key pair: a pre-generated key pair signed using the user's private key. 3. One-time pre-key: a disposable public key to ensure session uniqueness. A sends B their public identity key, public signed pre-key and one-time pre-key, and B sends back its public keys.",
+        "w": 1080,
+        "h": 1350
       },
       {
         "src": "/zines/whatsapp-encryption/06.webp",
-        "text": "Session key generation, step 2: verify, verify, verify. A verifies B's signed pre-key using B's public identity key, and B does the same for A. The private and public keys are used to create a shared session key: private identity key plus public identity key equals shared session key. Next page for further details."
+        "text": "Session key generation, step 2: verify, verify, verify. A verifies B's signed pre-key using B's public identity key, and B does the same for A. The private and public keys are used to create a shared session key: private identity key plus public identity key equals shared session key. Next page for further details.",
+        "w": 1080,
+        "h": 1350
       },
       {
         "src": "/zines/whatsapp-encryption/07.webp",
-        "text": "Session key generation. B asks, \"What did you want to talk about?\" A combines A's private key with B's public signed pre-key to get a partial key, and A's private key with B's public one-time pre-key to ensure uniqueness. B combines B's private key with A's public signed pre-key, and B's private key with A's public one-time pre-key. Step 3: tough math time. Both perform calculations to derive the same shared session key."
+        "text": "Session key generation. B asks, \"What did you want to talk about?\" A combines A's private key with B's public signed pre-key to get a partial key, and A's private key with B's public one-time pre-key to ensure uniqueness. B combines B's private key with A's public signed pre-key, and B's private key with A's public one-time pre-key. Step 3: tough math time. Both perform calculations to derive the same shared session key.",
+        "w": 1080,
+        "h": 1350
       },
       {
         "src": "/zines/whatsapp-encryption/08.webp",
-        "text": "Message encryption. The sender writes \"Hello!!\". It is combined with the session key into ciphertext plus a nonce, which travels as scrambled characters. The recipient receives the cipher and nonce, combines them with the session key, and gets \"Hello!!\" back, then replies \"Hi...\"."
+        "text": "Message encryption. The sender writes \"Hello!!\". It is combined with the session key into ciphertext plus a nonce, which travels as scrambled characters. The recipient receives the cipher and nonce, combines them with the session key, and gets \"Hello!!\" back, then replies \"Hi...\".",
+        "w": 1080,
+        "h": 1350
       },
       {
         "src": "/zines/whatsapp-encryption/09.webp",
-        "text": "What can WhatsApp see? It can see who you talk to, when, how often, your phone number, your profile photo and where you are. It can't see your messages, photos, voice notes or calls."
+        "text": "What can WhatsApp see? It can see who you talk to, when, how often, your phone number, your profile photo and where you are. It can't see your messages, photos, voice notes or calls.",
+        "w": 1080,
+        "h": 1350
       }
     ]
   },
@@ -65,31 +83,45 @@
     "pages": [
       {
         "src": "/zines/getting-started-with-juju/01.webp",
-        "text": "Getting started with Juju in 15 mins: a tech zine. A stick figure surrounded by databases, a lock, files and code says \"aah so much to do\". Try Juju!"
+        "text": "Getting started with Juju in 15 mins: a tech zine. A stick figure surrounded by databases, a lock, files and code says \"aah so much to do\". Try Juju!",
+        "w": 1041,
+        "h": 1430
       },
       {
         "src": "/zines/getting-started-with-juju/02.webp",
-        "text": "\"What is Juju?\" Juju is a tool that installs, connects and runs software for you, so you don't have to set up each piece by hand, using charms. Say what you want and it handles the how. \"Oh wait, really!!?\" Yes, you can create a working app connected to its database!!"
+        "text": "\"What is Juju?\" Juju is a tool that installs, connects and runs software for you, so you don't have to set up each piece by hand, using charms. Say what you want and it handles the how. \"Oh wait, really!!?\" Yes, you can create a working app connected to its database!!",
+        "w": 1055,
+        "h": 1650
       },
       {
         "src": "/zines/getting-started-with-juju/03.webp",
-        "text": "\"Oh, I don't even know the vocab, bro.\" The user talks to the client, the client talks to the controller, and the controller works with the cloud and Charmhub. 1. Client: the juju command line tool you type commands into. 2. Cloud: where things run. 3. Controller: Juju's brain. 4. Charmhub: the store where charms are published."
+        "text": "\"Oh, I don't even know the vocab, bro.\" The user talks to the client, the client talks to the controller, and the controller works with the cloud and Charmhub. 1. Client: the juju command line tool you type commands into. 2. Cloud: where things run. 3. Controller: Juju's brain. 4. Charmhub: the store where charms are published.",
+        "w": 1130,
+        "h": 1663
       },
       {
         "src": "/zines/getting-started-with-juju/04.webp",
-        "text": "Set up. With this setup, you will have a Kubernetes cluster and Juju ready. Charm: a package of operational know-how for a piece of software. What do you need? Ubuntu 24.04, a machine with 4 CPUs, 8 GB RAM and a 50 GB disk. You hand Juju Postgres plus instructions. Too much jargon time: sudo snap install microk8s --classic; sudo microk8s enable dns hostpath-storage; sudo snap install juju --channel=3.6; sudo microk8s config | juju add-k8s my-k8s --client"
+        "text": "Set up. With this setup, you will have a Kubernetes cluster and Juju ready. Charm: a package of operational know-how for a piece of software. What do you need? Ubuntu 24.04, a machine with 4 CPUs, 8 GB RAM and a 50 GB disk. You hand Juju Postgres plus instructions. Too much jargon time: sudo snap install microk8s --classic; sudo microk8s enable dns hostpath-storage; sudo snap install juju --channel=3.6; sudo microk8s config | juju add-k8s my-k8s --client",
+        "w": 1111,
+        "h": 1613
       },
       {
         "src": "/zines/getting-started-with-juju/05.webp",
-        "text": "Bootstrap: creates the controller on the cloud. juju bootstrap my-k8s my-ctrl. add-model: creates a workspace for one project. juju add-model chat"
+        "text": "Bootstrap: creates the controller on the cloud. juju bootstrap my-k8s my-ctrl. add-model: creates a workspace for one project. juju add-model chat",
+        "w": 1109,
+        "h": 755
       },
       {
         "src": "/zines/getting-started-with-juju/06.webp",
-        "text": "deploy: grabs a charm and runs it. juju deploy postgresql-k8s. integrate: connects two apps; they swap passwords and addresses for you. juju integrate charm_name-k8s postgresql-k8s. You'll know it worked when juju status shows active."
+        "text": "deploy: grabs a charm and runs it. juju deploy postgresql-k8s. integrate: connects two apps; they swap passwords and addresses for you. juju integrate charm_name-k8s postgresql-k8s. You'll know it worked when juju status shows active.",
+        "w": 1106,
+        "h": 1173
       },
       {
         "src": "/zines/getting-started-with-juju/07.webp",
-        "text": "Things that confused me, so don't let them confuse you. 1. A charm and your Juju version may not be compatible. What to do: check with juju info <charm>. 2. integrate can fail if an app has several possible connections. Be specific: postgresql-k8s:database"
+        "text": "Things that confused me, so don't let them confuse you. 1. A charm and your Juju version may not be compatible. What to do: check with juju info <charm>. 2. integrate can fail if an app has several possible connections. Be specific: postgresql-k8s:database",
+        "w": 1098,
+        "h": 1453
       }
     ]
   }

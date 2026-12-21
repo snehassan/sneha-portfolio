@@ -1,102 +1,94 @@
 "use client";
 
-import { useCallback, useEffect, useRef, useState } from "react";
+import { useCallback, useEffect, useState } from "react";
 import type { Zine } from "@/data/zines";
 
-/** Flip through a zine one page at a time: buttons, arrow keys, swipe, or the thumbnail strip. */
+/**
+ * A zine laid out like a comic strip: every page is a panel, read top to
+ * bottom, left to right. Wide pages span the whole row. Click a panel to
+ * open it large; arrow keys move through pages there, Esc closes.
+ */
 export function ZineReader({ zine }: { zine: Zine }) {
   const n = zine.pages.length;
-  const [i, setI] = useState(0);
-  const [dir, setDir] = useState<"next" | "prev">("next");
-  const [showText, setShowText] = useState(false);
-  const touchX = useRef<number | null>(null);
+  const [open, setOpen] = useState<number | null>(null);
 
-  const go = useCallback(
-    (to: number) => {
-      const t = Math.max(0, Math.min(n - 1, to));
-      if (t === i) return;
-      setDir(t > i ? "next" : "prev");
-      setI(t);
-    },
-    [i, n],
-  );
-
-  // open at #page-3 if linked that way, and keep the hash in sync
-  useEffect(() => {
-    const m = window.location.hash.match(/page-(\d+)/);
-    if (m) setI(Math.max(0, Math.min(n - 1, Number(m[1]) - 1)));
-  }, [n]);
-  useEffect(() => {
-    history.replaceState(null, "", i === 0 ? window.location.pathname : `#page-${i + 1}`);
-  }, [i]);
+  const close = useCallback(() => setOpen(null), []);
+  const step = useCallback((d: number) => setOpen((o) => (o == null ? o : Math.max(0, Math.min(n - 1, o + d)))), [n]);
 
   useEffect(() => {
+    if (open == null) return;
     const onKey = (e: KeyboardEvent) => {
-      const tag = (e.target as HTMLElement)?.tagName;
-      if (tag === "INPUT" || tag === "TEXTAREA") return;
-      if (e.key === "ArrowRight") go(i + 1);
-      if (e.key === "ArrowLeft") go(i - 1);
+      if (e.key === "Escape") close();
+      if (e.key === "ArrowRight") step(1);
+      if (e.key === "ArrowLeft") step(-1);
     };
     window.addEventListener("keydown", onKey);
-    return () => window.removeEventListener("keydown", onKey);
-  }, [go, i]);
-
-  // preload the next page
-  useEffect(() => {
-    if (i + 1 < n) {
-      const img = new Image();
-      img.src = zine.pages[i + 1].src;
-    }
-  }, [i, n, zine.pages]);
-
-  const page = zine.pages[i];
+    const prev = document.body.style.overflow;
+    document.body.style.overflow = "hidden";
+    return () => {
+      window.removeEventListener("keydown", onKey);
+      document.body.style.overflow = prev;
+    };
+  }, [open, close, step]);
 
   return (
-    <div className="zine-reader">
-      <div className="zine-stage">
-        <button type="button" className="zine-nav zine-nav--prev" onClick={() => go(i - 1)} disabled={i === 0} aria-label="Previous page">
-          ←
-        </button>
-        <figure
-          className={`zine-page zine-page--${zine.shadow}`}
-          onTouchStart={(e) => (touchX.current = e.touches[0].clientX)}
-          onTouchEnd={(e) => {
-            if (touchX.current == null) return;
-            const dx = e.changedTouches[0].clientX - touchX.current;
-            if (Math.abs(dx) > 40) go(dx < 0 ? i + 1 : i - 1);
-            touchX.current = null;
-          }}
-        >
-          {/* eslint-disable-next-line @next/next/no-img-element */}
-          <img key={page.src} src={page.src} alt={page.text} className={`zine-page__img zine-page__img--${dir}`} width={1080} height={1350} />
-        </figure>
-        <button type="button" className="zine-nav zine-nav--next" onClick={() => go(i + 1)} disabled={i === n - 1} aria-label="Next page">
-          →
-        </button>
+    <>
+      <div className={`zine-strip zine-strip--${zine.shadow}`}>
+        {zine.pages.map((p, i) => {
+          const wide = p.w / p.h > 1.2;
+          return (
+            <figure key={p.src} id={`page-${i + 1}`} className={"zine-panel" + (wide ? " zine-panel--wide" : "")}>
+              <button type="button" className="zine-panel__btn" onClick={() => setOpen(i)} aria-label={`Open page ${i + 1} larger`}>
+                {/* eslint-disable-next-line @next/next/no-img-element */}
+                <img src={p.src} alt={p.text} width={p.w} height={p.h} loading={i < 2 ? "eager" : "lazy"} />
+              </button>
+              <span className="zine-panel__num mono" aria-hidden="true">
+                {i + 1}
+              </span>
+            </figure>
+          );
+        })}
       </div>
-
-      <div className="zine-controls">
-        <span className="mono" aria-live="polite">
-          page {i + 1} of {n}
-        </span>
-        <button type="button" className="mono zine-link" onClick={() => setShowText((s) => !s)} aria-expanded={showText}>
-          {showText ? "hide text" : "read this page as text"}
-        </button>
-      </div>
-      {showText && <p className="zine-text">{page.text}</p>}
-
-      <div className="zine-thumbs" role="tablist" aria-label="Pages">
-        {zine.pages.map((p, k) => (
-          <button key={p.src} type="button" role="tab" aria-selected={k === i} aria-label={`Page ${k + 1}`} className={"zine-thumb" + (k === i ? " is-on" : "")} onClick={() => go(k)}>
-            {/* eslint-disable-next-line @next/next/no-img-element */}
-            <img src={p.src} alt="" loading="lazy" />
-          </button>
-        ))}
-      </div>
-
-      <p className="mono" style={{ fontSize: 11, color: "var(--muted)", marginTop: 14 }}>
-        tip: use ← → keys, or swipe on your phone
+      <p className="mono" style={{ fontSize: 11, color: "var(--muted)", textAlign: "center", marginTop: 18 }}>
+        the end · click any panel to see it up close
       </p>
-    </div>
+
+      {open != null && (
+        <div className="zine-zoom" role="dialog" aria-modal="true" aria-label={`Page ${open + 1} of ${n}`} onClick={close}>
+          <button type="button" className="zine-zoom__close mono" onClick={close} aria-label="Close">
+            close ✕
+          </button>
+          <button
+            type="button"
+            className="zine-nav zine-zoom__prev"
+            onClick={(e) => {
+              e.stopPropagation();
+              step(-1);
+            }}
+            disabled={open === 0}
+            aria-label="Previous page"
+          >
+            ←
+          </button>
+          {/* eslint-disable-next-line @next/next/no-img-element */}
+          <img key={open} src={zine.pages[open].src} alt={zine.pages[open].text} className="zine-zoom__img" onClick={(e) => e.stopPropagation()} />
+          <button
+            type="button"
+            className="zine-nav zine-zoom__next"
+            onClick={(e) => {
+              e.stopPropagation();
+              step(1);
+            }}
+            disabled={open === n - 1}
+            aria-label="Next page"
+          >
+            →
+          </button>
+          <span className="zine-zoom__count mono">
+            {open + 1} / {n}
+          </span>
+        </div>
+      )}
+    </>
   );
 }
