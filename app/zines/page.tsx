@@ -2,7 +2,6 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { PageShell } from "@/components/PageShell";
 import { pageMeta } from "@/lib/seo";
-import { fmtPostDate } from "@/lib/post";
 import { zines } from "@/data/zines";
 
 export const metadata: Metadata = pageMeta({
@@ -31,7 +30,7 @@ export default function Zines() {
               <img src={z.pages[0].src} alt={`Cover of the zine ${z.title}`} className="zine-stack__front" />
             </div>
             <div className="zine-tile__meta mono">
-              {fmtPostDate(z.date)} · {z.pages.length} PAGES
+              {z.pages.length} PAGES
             </div>
             <h2 className="proj-title" style={{ margin: "4px 0 6px" }}>
               {z.title}
