@@ -85,7 +85,8 @@
         "compatibility",
         "deploy",
         "charmhub"
-      ]
+      ],
+      "demo": "https://charm-juju-compatibility-checker.vercel.app"
     },
     {
       "slug": "biosemantic-bridge",
