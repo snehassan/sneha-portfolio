@@ -23,6 +23,7 @@ function validProject(p: Project) {
     strList(p.tags, 12, 40) &&
     str(p.link, 300) &&
     (p.link === "" || /^https?:\/\//.test(p.link) || p.link.startsWith("/")) &&
+    (p.demo === undefined || p.demo === "" || (str(p.demo, 300) && /^https?:\/\//.test(p.demo))) &&
     str(p.img, 300) &&
     (p.img === "" || p.img.startsWith("/") || /^https:\/\//.test(p.img)) &&
     str(p.alt, 200) &&

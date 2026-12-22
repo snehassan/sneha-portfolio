@@ -282,8 +282,12 @@ export function ProjectsAdmin({ initial, initialArchive }: { initial: Project[];
                       <span style={hint}>comma separated</span>
                     </div>
                     <div>
-                      <label style={label}>LINK (OPTIONAL)</label>
+                      <label style={label}>REPO OR WRITE-UP LINK (OPTIONAL)</label>
                       <input value={p.link} onChange={(e) => set(i, "link", e.target.value.trim())} placeholder="https://github.com/..." style={field} />
+                    </div>
+                    <div>
+                      <label style={label}>LIVE DEMO LINK (OPTIONAL)</label>
+                      <input value={p.demo || ""} onChange={(e) => set(i, "demo", e.target.value.trim())} placeholder="https://my-app.vercel.app" style={field} />
                     </div>
                   </div>
 

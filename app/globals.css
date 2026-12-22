@@ -307,6 +307,7 @@ a.back-link {
 .proj-foot { display: flex; gap: 8px; flex-wrap: wrap; align-items: center; font-family: var(--font-mono), monospace; font-size: 12px; }
 .proj-foot .tag { padding: 2px 8px; }
 .proj-foot a { margin-left: auto; }
+.proj-foot a + a { margin-left: 0; }
 
 /* experience timeline, light theme */
 .timeline { display: grid; grid-template-columns: 24px 1fr; gap: 0 24px; }
