@@ -19,6 +19,8 @@ export type Project = {
   tags: string[];
   /** repo or write-up URL; "" when there isn't one */
   link: string;
+  /** live, usable version of the project (optional) */
+  demo?: string;
   /** image path; "" for a patterned placeholder */
   img: string;
   alt: string;

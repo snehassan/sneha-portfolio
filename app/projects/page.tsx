@@ -39,6 +39,11 @@ function Card({ p, big }: { p: Project; big?: boolean }) {
               {t}
             </span>
           ))}
+          {p.demo && (
+            <a href={p.demo} target="_blank" rel="noreferrer" aria-label={`Try ${p.title}`}>
+              try it →
+            </a>
+          )}
           {p.link && (
             <a href={p.link} target="_blank" rel="noreferrer">
               {/github\.com/.test(p.link) ? "repo →" : "see it →"}

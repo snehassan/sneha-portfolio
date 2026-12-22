@@ -59,6 +59,35 @@
       ]
     },
     {
+      "slug": "will-it-deploy",
+      "title": "will-it-deploy",
+      "kind": "Side project",
+      "org": "Personal, open source",
+      "result": "Check if a charm supports your Juju version before you deploy it",
+      "body": "I tried to deploy a charm and only found out afterwards that it didn't support my version of Juju. The information was on Charmhub all along, but I couldn't find a quick way to check it up front, so I built one. Enter a charm name and a Juju version, and it fetches the rules for each revision from Charmhub, compares them with your version, including nested any-of and all-of groups, and answers YES, NO or UNKNOWN. It also lists the stable channels that will work. It runs as a small Flask web page or from the command line.",
+      "tags": [
+        "Python",
+        "Flask",
+        "Juju",
+        "Charmhub API",
+        "Vercel"
+      ],
+      "link": "https://github.com/snehassan/charm-juju-compatibility-checker",
+      "img": "/images/projects/will-it-deploy.svg",
+      "alt": "A form with a charm name and Juju version, and the answers: YES for two stable channels and UNKNOWN for a third",
+      "shadow": "blue",
+      "featured": false,
+      "home": false,
+      "homeLine": "",
+      "keywords": [
+        "juju",
+        "charm",
+        "compatibility",
+        "deploy",
+        "charmhub"
+      ]
+    },
+    {
       "slug": "biosemantic-bridge",
       "title": "BioSemantic Bridge",
       "kind": "Research",
