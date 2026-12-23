@@ -4,12 +4,31 @@ import { useCallback, useEffect, useState } from "react";
 import type { Zine } from "@/data/zines";
 
 /**
+ * Decide each panel's width so rows are always full: a wide page takes the
+ * whole row only when it starts one, and a page left alone gets the row.
+ */
+function layout(pages: Zine["pages"]): ("half" | "wide" | "solo")[] {
+  const out: ("half" | "wide" | "solo")[] = [];
+  let left = true; // is the next panel at the start of a row?
+  pages.forEach((p, i) => {
+    if (left && p.w / p.h > 1.2) out.push("wide");
+    else if (left && i === pages.length - 1) out.push("solo");
+    else {
+      out.push("half");
+      left = !left;
+    }
+  });
+  return out;
+}
+
+/**
  * A zine laid out like a comic strip: every page is a panel, read top to
  * bottom, left to right. Wide pages span the whole row. Click a panel to
  * open it large; arrow keys move through pages there, Esc closes.
  */
 export function ZineReader({ zine }: { zine: Zine }) {
   const n = zine.pages.length;
+  const kinds = layout(zine.pages);
   const [open, setOpen] = useState<number | null>(null);
 
   const close = useCallback(() => setOpen(null), []);
@@ -35,9 +54,8 @@ export function ZineReader({ zine }: { zine: Zine }) {
     <>
       <div className={`zine-strip zine-strip--${zine.shadow}`}>
         {zine.pages.map((p, i) => {
-          const wide = p.w / p.h > 1.2;
           return (
-            <figure key={p.src} id={`page-${i + 1}`} className={"zine-panel" + (wide ? " zine-panel--wide" : "")}>
+            <figure key={p.src} id={`page-${i + 1}`} className={`zine-panel zine-panel--${kinds[i]}`}>
               <button type="button" className="zine-panel__btn" onClick={() => setOpen(i)} aria-label={`Open page ${i + 1} larger`}>
                 {/* eslint-disable-next-line @next/next/no-img-element */}
                 <img src={p.src} alt={p.text} width={p.w} height={p.h} loading={i < 2 ? "eager" : "lazy"} />

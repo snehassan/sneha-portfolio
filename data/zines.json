@@ -124,5 +124,74 @@
         "h": 1453
       }
     ]
+  },
+  {
+    "slug": "containers-in-15-mins",
+    "title": "Containers in 15 Mins",
+    "date": "2026-12-23",
+    "summary": "A hand-drawn zine on what containers really are: a program with walls around it. Covers namespaces, cgroups, images, containers vs VMs, and three Docker commands to try yourself.",
+    "tags": [
+      "containers",
+      "docker",
+      "linux",
+      "devops"
+    ],
+    "shadow": "lavender",
+    "pages": [
+      {
+        "src": "/zines/containers-in-15-mins/01.webp",
+        "text": "Containers in 15 mins: a tech zine. A little face peeks out of a box and says \"Hi, I'm a process\".",
+        "w": 967,
+        "h": 1364
+      },
+      {
+        "src": "/zines/containers-in-15-mins/02.webp",
+        "text": "Your code never runs alone. It needs a language version, libraries, config and more. If your laptop has Python 3.12 and the server has 3.9, your code breaks. A container image packs the app with the files it needs, so what you test is what you ship.",
+        "w": 1235,
+        "h": 1241
+      },
+      {
+        "src": "/zines/containers-in-15-mins/03.webp",
+        "text": "Mario bumps a question block from below, and out pops a gear: \"Hi, I'm a process\". Your computer is like an office building. Every running program is a person. A container puts up partitions around the worker. The manager (the kernel) is the same and there is no extra construction. The worker can't see past the partitions, so they think they have the whole office to themselves. Oof, that's some entitlement.",
+        "w": 1205,
+        "h": 1610
+      },
+      {
+        "src": "/zines/containers-in-15-mins/04.webp",
+        "text": "Starting a container does not start a new computer. It starts a program with walls around it. Super fast mode.",
+        "w": 1030,
+        "h": 674
+      },
+      {
+        "src": "/zines/containers-in-15-mins/05.webp",
+        "text": "Namespace. Every program running on a machine shares the same list of running programs, same network and same hostname. Put a program in a namespace and it gets its own copy of one of those and can't see the original. A namespace hides one kind of thing.",
+        "w": 1174,
+        "h": 1439
+      },
+      {
+        "src": "/zines/containers-in-15-mins/06.webp",
+        "text": "Cgroups. Cgroups put programs into a group. But wait... It then limits and measures how much of the computer a group can use. Like a strict parent handing out cookies: \"2 cookies each. That's it!!\" Namespaces are the walls; cgroups are the electricity meter.",
+        "w": 1169,
+        "h": 1412
+      },
+      {
+        "src": "/zines/containers-in-15-mins/07.webp",
+        "text": "Container vs virtual machine. A VM brings its own kernel (or in building terms, it is a second building with its own manager). A container borrows the host's kernel. Guess who is getting invited for the potluck?!",
+        "w": 1160,
+        "h": 1011
+      },
+      {
+        "src": "/zines/containers-in-15-mins/08.webp",
+        "text": "Images. An image is like a recipe with ingredients pre-packed: apps, libraries, instructions. A container is the cake you make from it. The recipe never changes.",
+        "w": 1065,
+        "h": 1201
+      },
+      {
+        "src": "/zines/containers-in-15-mins/09.webp",
+        "text": "Try it yourself. 1. docker run --rm alpine ps (shows namespaces). 2. docker run --rm alpine uname -r (shows the host's kernel version). 3. docker run --rm --memory=256m alpine cat /sys/fs/cgroup/memory.max (shows cgroups).",
+        "w": 1219,
+        "h": 1312
+      }
+    ]
   }
 ]
