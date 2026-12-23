@@ -714,7 +714,8 @@ a.back-link {
 .zine-strip--mint { box-shadow: 12px 12px 0 var(--pastel-mint); }
 .zine-strip--pink { box-shadow: 12px 12px 0 var(--pastel-pink); }
 .zine-panel { position: relative; margin: 0; background: #fff; display: flex; align-items: center; justify-content: center; transition: transform 0.15s ease; }
-.zine-panel--wide { grid-column: 1 / -1; }
+.zine-panel--wide, .zine-panel--solo { grid-column: 1 / -1; }
+.zine-panel--solo .zine-panel__btn img { max-width: 560px; margin: 0 auto; }
 .zine-panel:hover { transform: rotate(-0.4deg) scale(1.01); z-index: 1; }
 .zine-panel__btn { display: block; width: 100%; padding: 0; border: 0; background: none; cursor: zoom-in; }
 .zine-panel__btn img { display: block; width: 100%; height: auto; }
