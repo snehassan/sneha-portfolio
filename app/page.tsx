@@ -9,7 +9,6 @@ import { CurrentProjects } from "@/components/CurrentProjects";
 import { current } from "@/data/current";
 import { MEDIUM_URL } from "@/lib/medium";
 import { getAllPosts } from "@/lib/blog";
-import { primaryResume } from "@/data/resumes";
 import { projects } from "@/data/projects";
 
 // Homepage "Work" list: projects marked "show on homepage" in /projects/admin.
@@ -134,11 +133,7 @@ export default function Home() {
       <p style={{ margin: "0 0 20px", textWrap: "pretty" }}>
         The fastest way to reach me is{" "}
         <a href="mailto:snehahassan7920@gmail.com">snehahassan7920@gmail.com</a>.
-        Here&apos;s my{" "}
-        <a href={primaryResume.file} target="_blank" rel="noreferrer">
-          resume
-        </a>{" "}
-        (<Link href="/resume">other versions</Link>); I&apos;m also on{" "}
+        I&apos;m also on{" "}
         <a href="https://github.com/snehassan" target="_blank" rel="noreferrer">
           GitHub
         </a>
@@ -154,7 +149,7 @@ export default function Home() {
         <a href={MEDIUM_URL} target="_blank" rel="noreferrer">
           Medium
         </a>
-        . More about <Link href="/about">the human behind the resume</Link>.
+        . More about <Link href="/about">the human behind the code</Link>.
       </p>
 
       <CurrentProjects items={current} />
