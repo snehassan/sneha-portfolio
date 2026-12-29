@@ -13,7 +13,7 @@ export const metadata: Metadata = pageMeta({
 
 export default function About() {
   return (
-    <PageShell eyebrow="the human behind the resume" title="About">
+    <PageShell eyebrow="the human behind the code" title="About">
       <figure className="about-photo">
         {/* eslint-disable-next-line @next/next/no-img-element */}
         <img src="/images/sneha.jpg" alt="Sneha Hassan, smiling, chin resting on her hand" width={400} height={400} />

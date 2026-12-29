@@ -12,7 +12,6 @@ export const NAV = [
   { href: "/pet", label: "pet" },
   { href: "/guestbook", label: "guestbook" },
   { href: "/about", label: "about" },
-  { href: "/resume", label: "resume" },
 ];
 
 /** Top-right nav on inner pages. Highlights the current page. */
