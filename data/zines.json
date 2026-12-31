@@ -193,5 +193,56 @@
         "h": 1312
       }
     ]
+  },
+  {
+    "slug": "learn-pebble-with-me",
+    "title": "Learn Pebble with Me",
+    "date": "2026-12-31",
+    "summary": "A hand-drawn zine on Pebble, Canonical's tiny service supervisor, explained as a babysitter with a to-do list: services, layers, plans, replans, and the mistakes to avoid.",
+    "tags": [
+      "pebble",
+      "containers",
+      "canonical",
+      "devops"
+    ],
+    "shadow": "mint",
+    "pages": [
+      {
+        "src": "/zines/learn-pebble-with-me/01.webp",
+        "text": "Learn Pebble with me. A babysitter, labelled \"me as a babysitter / Pebble\", says \"Please stop crying\" to three upset kids: \"waaa..\", \"waaaaaaaaaa\" and \"nooooo!!\"",
+        "w": 1131,
+        "h": 1256
+      },
+      {
+        "src": "/zines/learn-pebble-with-me/02.webp",
+        "text": "Pebble is a tiny supervisor that runs your programs from a YAML recipe and keeps them alive. Why Pebble?? Containers run several programs. Something must start them in order, restart crashes and check the health.",
+        "w": 1125,
+        "h": 1055
+      },
+      {
+        "src": "/zines/learn-pebble-with-me/03.webp",
+        "text": "Pebble in a nutshell. Think of a babysitter with a to-do list. Services are the kids, i.e. the programs you want running. Layers are the notes the parents leave: Sam has to be in bed by 8 pm. Rocky will ask for an extra cookie, don't give it to him. The plan is all the layers read together, so the babysitter knows what to do. Replan is the parents saying, \"we left you a new note, follow that now\". The babysitter: \"Great, more work now\".",
+        "w": 1205,
+        "h": 1673
+      },
+      {
+        "src": "/zines/learn-pebble-with-me/04.webp",
+        "text": "What does the babysitter do all day? 1. Starts things: gets each kid doing their activity. 2. Restarts things: if a kid stops (program crashes), they get them going again. 3. Follows order: if one kid needs another to go first, she does them in order. (\"Me first!\" \"No, me first.\") 4. Checks in: every so often, she peeks in to make sure everyone's okay (health checks).",
+        "w": 1179,
+        "h": 1487
+      },
+      {
+        "src": "/zines/learn-pebble-with-me/05.webp",
+        "text": "Important commands and vocabulary. pebble plan: shows all layers and the final picture of what should run. pebble add: updates the plan. pebble replan: starts the updated plan. pebble start http-server: control one service by hand.",
+        "w": 1233,
+        "h": 1154
+      },
+      {
+        "src": "/zines/learn-pebble-with-me/06.webp",
+        "text": "Issues you can commonly face. 1. Set PEBBLE in every terminal, or Pebble looks in the wrong folder. 2. pebble add, then pebble replan.",
+        "w": 1165,
+        "h": 711
+      }
+    ]
   }
 ]
