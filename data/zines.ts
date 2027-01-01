@@ -11,6 +11,8 @@ export type Zine = {
   title: string;
   date: string; // YYYY-MM-DD
   summary: string;
+  /** the section it sits under on /zines; zines sharing a name are grouped */
+  group: string;
   tags: string[];
   shadow: "lavender" | "blue" | "peach" | "mint" | "pink" | "gray";
   pages: ZinePage[];

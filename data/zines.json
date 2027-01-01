@@ -4,6 +4,7 @@
     "title": "WhatsApp End-to-End Encryption: How Does It Work?",
     "date": "2026-12-20",
     "summary": "A hand-drawn zine on the Signal protocol: identity keys, session keys, message encryption, and what WhatsApp can and can't see.",
+    "group": "Security and privacy",
     "tags": [
       "security",
       "encryption",
@@ -73,6 +74,7 @@
     "title": "Getting Started with Juju in 15 Mins",
     "date": "2026-12-21",
     "summary": "A hand-drawn zine for Juju beginners: what Juju and charms are, the vocab, setting up MicroK8s, and deploying and connecting PostgreSQL, plus the things that confused me.",
+    "group": "Canonical products",
     "tags": [
       "juju",
       "kubernetes",
@@ -130,6 +132,7 @@
     "title": "Containers in 15 Mins",
     "date": "2026-12-23",
     "summary": "A hand-drawn zine on what containers really are: a program with walls around it. Covers namespaces, cgroups, images, containers vs VMs, and three Docker commands to try yourself.",
+    "group": "Containers and Linux",
     "tags": [
       "containers",
       "docker",
@@ -199,6 +202,7 @@
     "title": "Learn Pebble with Me",
     "date": "2026-12-31",
     "summary": "A hand-drawn zine on Pebble, Canonical's tiny service supervisor, explained as a babysitter with a to-do list: services, layers, plans, replans, and the mistakes to avoid.",
+    "group": "Canonical products",
     "tags": [
       "pebble",
       "containers",
